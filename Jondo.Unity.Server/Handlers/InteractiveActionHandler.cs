@@ -27,6 +27,12 @@ namespace Jondo.Unity.Server.Handlers
                 if (action.Kind == InteractiveActionKind.PassageMarker) return;
                 elementId = interactive.Element.Id;
             }
+            // The rock is a real multi-action recipe, not a generic quest-prop click.
+            if (resolved && action.Kind == InteractiveActionKind.RepellentRecipe)
+            {
+                await CrocuzkoRepellent.UseAsync(session, interactive, action);
+                return;
+            }
             // A door's destination belongs to the dream, not the roleplay map. Resolve an
             // omitted element ID first, but let the active room consume the click before scenery.
             if ((!resolved || action.Kind == InteractiveActionKind.DreamDoor) &&
@@ -96,7 +102,9 @@ namespace Jondo.Unity.Server.Handlers
             // tick only once the right explosive goes off.
             if (await TimeExplosivesHandler.TryAsync(session, mapId, elementId, skillInstanceId)) return;
 
-            if (await Managers.Quests.OnInteractiveUsedAsync(session, mapId, elementId, skillInstanceId))
+            bool stayOnMap = false;
+            if (await Managers.Quests.OnInteractiveUsedAsync(session, mapId, elementId, skillInstanceId,
+                binding => stayOnMap = binding.StayOnMap))
             {
                 // A statue prayed at no longer offers «Rezar».
                 if (InteractiveWays.Has(mapId, elementId)) await InteractiveWaysHandler.RefreshAsync(session, mapId);
@@ -105,7 +113,7 @@ namespace Jondo.Unity.Server.Handlers
                 // So does a named way: the statue's «Hacia el territorio de los dioses» (48) is what
                 // «La colère des dieux» asks to take, and it leads to the gods' territory
                 // (content/interactives/ways.json); a way that leads nowhere, «Rezar», stays put.
-                if (resolved)
+                if (resolved && !stayOnMap)
                 {
                     if (action.Kind == InteractiveActionKind.Teleport)
                         await TeleportHandler.UseAsync(session, interactive.Element.Id, action.SkillId);
@@ -120,8 +128,17 @@ namespace Jondo.Unity.Server.Handlers
             // click that comes once the fights are won.
             if (await ScriptedFightHandler.TryElementAsync(session, mapId, elementId)) return;
 
-            // The day's room's altar: the offering's prayer.
+            // The Protector's four prayers are independent of the daily offering.
+            bool protectorPrayer = await ProtectorBlessingHandler.TryRecordAsync(session, mapId, elementId);
+            // Preserve the ordinary daily prayer, including when both quests are active.
             if (await AlmanaxOfferingHandler.OnAltarUsedAsync(session, mapId, elementId)) return;
+            if (protectorPrayer)
+            {
+                await session.SendAsync(InteractiveUseMessages.Started(session, elementId, Jondo.Unity.World.Quests.QuestBinding.DefaultSkill));
+                await InteractiveUseMessages.ReleaseAsync(session, elementId, Jondo.Unity.World.Quests.QuestBinding.DefaultSkill,
+                    AlmanaxTemple.AltarCell, Jondo.Unity.World.Quests.QuestBinding.DefaultType);
+                return;
+            }
 
             // Something that only speaks (InteractiveMessages): a tombstone's epitaph, a statue, the
             // hourglass that sends you back out. After the quests, which take the element first when

@@ -8329,7 +8329,7 @@
    "objective": 18507,
    "quest": 2446,
    "kind": "beat",
-   "monster": 6942,
+   "monster": 6921,
    "map": 221250560,
    "afterObjectives": [18506],
    "why": "«Encuentra la fuente de las llamas frías»: the fight against the puppet in the Deblers' cottage opens the cellar."
@@ -16412,6 +16412,112 @@
    "anyOrder": true,
    "why": "«La crisis de fe» (2056): Djonz's fight (14793) must not hold back the other interviewees, who can be visited in any order (Dofus pour les noobs)."
   },
+    {"objective": 12205, "quest": 1847, "kind": "order", "afterObjectives": [], "why": "Quest 1847: preserve native objective order; authored dialogue handles completion and native item exchange."},
+    {"objective": 12206, "quest": 1847, "kind": "order", "afterObjectives": [12205], "why": "Quest 1847: preserve native objective order; authored dialogue handles completion and native item exchange."},
+    {"objective": 12207, "quest": 1847, "kind": "click", "elements": [{"map": 179307525, "element": 537299}], "requires": [{"item": 18741, "count": 1}], "spends": true, "afterObjectives": [12206], "why": "Quest 1847: place traps on the upper-right plants (cell 108), consume the crafted chest, and stay on this map.", "stayOnMap": true},
+    {"objective": 12208, "quest": 1847, "kind": "order", "afterObjectives": [12207], "why": "Quest 1847: preserve native objective order; authored dialogue handles completion and native item exchange."},
+    {"objective": 12209, "quest": 1847, "kind": "order", "afterObjectives": [12208], "why": "Quest 1847: preserve native objective order; authored dialogue handles completion and native item exchange."},
+    {"objective": 12210, "quest": 1847, "kind": "order", "afterObjectives": [12209], "why": "Quest 1847: preserve native objective order; authored dialogue handles completion and native item exchange."},
+    {"objective": 12211, "quest": 1847, "kind": "order", "afterObjectives": [12210], "why": "Quest 1847: preserve native objective order; authored dialogue handles completion and native item exchange."},
+    {"objective": 12212, "quest": 1847, "kind": "reply", "map": 179307522, "replies": [32409], "afterObjectives": [12211], "why": "Quest 1847 (A armes egales), native 3.6.10.10 dialogue, quest, item and recipe catalogue; gameplay reference https://www.dofuspourlesnoobs.com/a-armes-egales.html. NPC placement and exact interactive mapping inferred; requires native client replay."},
+    {"objective": 12213, "quest": 1847, "kind": "order", "afterObjectives": [12212], "why": "Quest 1847: preserve native objective order; authored dialogue handles completion and native item exchange."},
+    {"objective": 12214, "quest": 1847, "kind": "order", "afterObjectives": [12213], "why": "Quest 1847: preserve native objective order; authored dialogue handles completion and native item exchange."},
+    {"objective": 12215, "quest": 1847, "kind": "order", "afterObjectives": [12214], "why": "Quest 1847: preserve native objective order; authored dialogue handles completion and native item exchange."},
+    {"objective": 12216, "quest": 1847, "kind": "order", "afterObjectives": [12215], "why": "Quest 1847: preserve native objective order; authored dialogue handles completion and native item exchange."},
+    {"objective": 12217, "quest": 1847, "kind": "order", "afterObjectives": [12216], "why": "Quest 1847: preserve native objective order; authored dialogue handles completion and native item exchange."},
+    {"objective": 12218, "quest": 1847, "kind": "click", "elements": [{"map": 179306499, "element": 509874}], "gives": [{"item": 18754, "count": 1}], "afterObjectives": [12217], "why": "Quest 1847 (A armes egales), native 3.6.10.10 dialogue, quest, item and recipe catalogue; gameplay reference https://www.dofuspourlesnoobs.com/a-armes-egales.html. NPC placement and exact interactive mapping inferred; requires native client replay."},
+    {"objective": 12219, "quest": 1847, "kind": "order", "afterObjectives": [12218], "why": "Quest 1847: preserve native objective order; authored dialogue handles completion and native item exchange."},
+    {"objective": 12245, "quest": 1847, "kind": "order", "afterObjectives": [12219], "why": "Quest 1847: preserve native objective order; authored dialogue handles completion and native item exchange."},
+    {"objective": 12220, "quest": 1848, "kind": "order", "afterObjectives": [], "why": "Quest 1848: native quest, NPC, monster and item catalogue; walkthrough https://www.dofuspourlesnoobs.com/nos-amies-les-betes.html. Dialogue links and placements inferred; native replay required."},
+    {"objective": 12221, "quest": 1848, "kind": "order", "afterObjectives": [12220], "why": "Quest 1848: native quest, NPC, monster and item catalogue; walkthrough https://www.dofuspourlesnoobs.com/nos-amies-les-betes.html. Dialogue links and placements inferred; native replay required."},
+    {"objective": 12222, "quest": 1848, "kind": "order", "afterObjectives": [12221], "why": "Quest 1848: native quest, NPC, monster and item catalogue; walkthrough https://www.dofuspourlesnoobs.com/nos-amies-les-betes.html. Dialogue links and placements inferred; native replay required."},
+    {"objective": 12223, "quest": 1848, "kind": "order", "afterObjectives": [12222], "anyOrder": true, "why": "Quest 1848: native quest, NPC, monster and item catalogue; walkthrough https://www.dofuspourlesnoobs.com/nos-amies-les-betes.html. Dialogue links and placements inferred; native replay required."},
+    {"objective": 12224, "quest": 1848, "kind": "click", "elements": [{"map": 179308548, "element": 509875}], "afterObjectives": [12222], "anyOrder": true, "gives": [{"item": 18755, "count": 1}], "stayOnMap": true, "why": "Quest 1848: native quest, NPC, monster and item catalogue; walkthrough https://www.dofuspourlesnoobs.com/nos-amies-les-betes.html. Dialogue links and placements inferred; native replay required."},
+    {"objective": 12225, "quest": 1848, "kind": "click", "elements": [{"map": 179307013, "element": 509876}], "afterObjectives": [12222], "anyOrder": true, "gives": [{"item": 18756, "count": 1}], "stayOnMap": true, "why": "Quest 1848: native quest, NPC, monster and item catalogue; walkthrough https://www.dofuspourlesnoobs.com/nos-amies-les-betes.html. Dialogue links and placements inferred; native replay required."},
+    {"objective": 12226, "quest": 1848, "kind": "order", "afterObjectives": [12222], "anyOrder": true, "requires": [{"item": 470, "count": 32}, {"item": 7033, "count": 16}], "spends": true, "gives": [{"item": 18757, "count": 4}], "why": "Quest 1848: native quest, NPC, monster and item catalogue; walkthrough https://www.dofuspourlesnoobs.com/nos-amies-les-betes.html. Dialogue links and placements inferred; native replay required."},
+    {"objective": 12227, "quest": 1848, "kind": "order", "afterObjectives": [12223, 12224, 12225, 12226], "anyOrder": true, "why": "Quest 1848: native quest, NPC, monster and item catalogue; walkthrough https://www.dofuspourlesnoobs.com/nos-amies-les-betes.html. Dialogue links and placements inferred; native replay required."},
+    {"objective": 12228, "quest": 1848, "kind": "order", "afterObjectives": [12223, 12224, 12225, 12226], "anyOrder": true, "why": "Quest 1848: native quest, NPC, monster and item catalogue; walkthrough https://www.dofuspourlesnoobs.com/nos-amies-les-betes.html. Dialogue links and placements inferred; native replay required."},
+    {"objective": 12229, "quest": 1848, "kind": "order", "afterObjectives": [12223, 12224, 12225, 12226], "anyOrder": true, "why": "Quest 1848: native quest, NPC, monster and item catalogue; walkthrough https://www.dofuspourlesnoobs.com/nos-amies-les-betes.html. Dialogue links and placements inferred; native replay required."},
+    {"objective": 12230, "quest": 1848, "kind": "order", "afterObjectives": [12223, 12224, 12225, 12226], "anyOrder": true, "why": "Quest 1848: native quest, NPC, monster and item catalogue; walkthrough https://www.dofuspourlesnoobs.com/nos-amies-les-betes.html. Dialogue links and placements inferred; native replay required."},
+    {"objective": 12231, "quest": 1848, "kind": "order", "afterObjectives": [12223, 12224, 12225, 12226], "anyOrder": true, "why": "Quest 1848: native quest, NPC, monster and item catalogue; walkthrough https://www.dofuspourlesnoobs.com/nos-amies-les-betes.html. Dialogue links and placements inferred; native replay required."},
+    {"objective": 12232, "quest": 1848, "kind": "enter", "map": 179307009, "afterObjectives": [12227, 12228, 12229, 12230, 12231], "why": "Quest 1848: native quest, NPC, monster and item catalogue; walkthrough https://www.dofuspourlesnoobs.com/nos-amies-les-betes.html. Dialogue links and placements inferred; native replay required."},
+    {"objective": 12233, "quest": 1848, "kind": "order", "afterObjectives": [12232], "requires": [{"item": 18756, "count": 1}], "spends": true, "why": "Quest 1848: native quest, NPC, monster and item catalogue; walkthrough https://www.dofuspourlesnoobs.com/nos-amies-les-betes.html. Dialogue links and placements inferred; native replay required."},
+    {"objective": 12234, "quest": 1848, "kind": "enter", "map": 179307010, "afterObjectives": [12233], "why": "Quest 1848: native quest, NPC, monster and item catalogue; walkthrough https://www.dofuspourlesnoobs.com/nos-amies-les-betes.html. Dialogue links and placements inferred; native replay required."},
+    {"objective": 12235, "quest": 1848, "kind": "beat", "map": 179307010, "monsters": [4839, 4840, 4841, 4842, 4843, 4844, 4845, 4846], "allMonsters": true, "afterObjectives": [12234], "requires": [{"item": 18759, "count": 8}, {"item": 18757, "count": 4}, {"item": 18747, "count": 1}, {"item": 18755, "count": 1}], "spends": true, "gives": [{"item": 18760, "count": 4}], "why": "Quest 1848: native quest, NPC, monster and item catalogue; walkthrough https://www.dofuspourlesnoobs.com/nos-amies-les-betes.html. Dialogue links and placements inferred; native replay required."},
+    {"objective": 12236, "quest": 1848, "kind": "order", "afterObjectives": [12235], "why": "Quest 1848: native quest, NPC, monster and item catalogue; walkthrough https://www.dofuspourlesnoobs.com/nos-amies-les-betes.html. Dialogue links and placements inferred; native replay required."},
+    {"objective": 12237, "quest": 1848, "kind": "order", "afterObjectives": [12236], "why": "Quest 1848: native quest, NPC, monster and item catalogue; walkthrough https://www.dofuspourlesnoobs.com/nos-amies-les-betes.html. Dialogue links and placements inferred; native replay required."},
+    {"objective": 12238, "quest": 1848, "kind": "use", "afterObjectives": [12237], "requires": [{"item": 18762, "count": 1}], "why": "Quest 1848: native quest, NPC, monster and item catalogue; walkthrough https://www.dofuspourlesnoobs.com/nos-amies-les-betes.html. Dialogue links and placements inferred; native replay required."},
+    {"objective": 12239, "quest": 1848, "kind": "enter", "map": 180093952, "afterObjectives": [12238], "why": "Quest 1848: native quest, NPC, monster and item catalogue; walkthrough https://www.dofuspourlesnoobs.com/nos-amies-les-betes.html. Dialogue links and placements inferred; native replay required."},
+    {"objective": 12240, "quest": 1848, "kind": "order", "afterObjectives": [12239], "why": "Quest 1848: native quest, NPC, monster and item catalogue; walkthrough https://www.dofuspourlesnoobs.com/nos-amies-les-betes.html. Dialogue links and placements inferred; native replay required."},
+    {"objective": 12241, "quest": 1848, "kind": "order", "afterObjectives": [12240], "why": "Quest 1848: native quest, NPC, monster and item catalogue; walkthrough https://www.dofuspourlesnoobs.com/nos-amies-les-betes.html. Dialogue links and placements inferred; native replay required."},
+    {"objective": 12334, "quest": 1849, "kind": "click", "elements": [{"map": 179306497, "element": 509887}, {"map": 179306498, "element": 509888}], "afterObjectives": [12242], "stayOnMap": true, "why": "Quest 1849: native NPC, quest, item, monster and interactive catalogue; route reference https://www.dofuspourlesnoobs.com/il-a-fui-il-a-tout-compris.html. Eight-hour rotation windows inferred; exact official schedule unknown."},
+    {"objective": 12335, "quest": 1849, "kind": "order", "afterObjectives": [12334], "why": "Quest 1849: native NPC, quest, item, monster and interactive catalogue; route reference https://www.dofuspourlesnoobs.com/il-a-fui-il-a-tout-compris.html. Eight-hour rotation windows inferred; exact official schedule unknown."},
+    {"objective": 12336, "quest": 1849, "kind": "click", "elements": [{"map": 179306500, "element": 509889}], "afterObjectives": [12335], "stayOnMap": true, "why": "Quest 1849: native NPC, quest, item, monster and interactive catalogue; route reference https://www.dofuspourlesnoobs.com/il-a-fui-il-a-tout-compris.html. Eight-hour rotation windows inferred; exact official schedule unknown."},
+    {"objective": 12337, "quest": 1849, "kind": "order", "afterObjectives": [12336], "why": "Quest 1849: native NPC, quest, item, monster and interactive catalogue; route reference https://www.dofuspourlesnoobs.com/il-a-fui-il-a-tout-compris.html. Eight-hour rotation windows inferred; exact official schedule unknown."},
+    {"objective": 12338, "quest": 1849, "kind": "order", "afterObjectives": [12337], "why": "Quest 1849: native NPC, quest, item, monster and interactive catalogue; route reference https://www.dofuspourlesnoobs.com/il-a-fui-il-a-tout-compris.html. Eight-hour rotation windows inferred; exact official schedule unknown."},
+    {"objective": 12339, "quest": 1849, "kind": "click", "elements": [{"map": 179307012, "element": 509890}], "afterObjectives": [12338], "stayOnMap": true, "why": "Quest 1849: native NPC, quest, item, monster and interactive catalogue; route reference https://www.dofuspourlesnoobs.com/il-a-fui-il-a-tout-compris.html. Eight-hour rotation windows inferred; exact official schedule unknown."},
+    {"objective": 12340, "quest": 1849, "kind": "order", "afterObjectives": [12339], "why": "Quest 1849: native NPC, quest, item, monster and interactive catalogue; route reference https://www.dofuspourlesnoobs.com/il-a-fui-il-a-tout-compris.html. Eight-hour rotation windows inferred; exact official schedule unknown."},
+    {"objective": 12341, "quest": 1849, "kind": "order", "afterObjectives": [12340], "why": "Quest 1849: native NPC, quest, item, monster and interactive catalogue; route reference https://www.dofuspourlesnoobs.com/il-a-fui-il-a-tout-compris.html. Eight-hour rotation windows inferred; exact official schedule unknown."},
+    {"objective": 12341, "quest": 1849, "kind": "click", "elements": [{"map": 179309059, "element": 509891}], "afterObjectives": [12340], "onlyGives": true, "gives": [{"item": 18786, "count": 1}], "stayOnMap": true, "requires": [{"item": 18785, "count": 1}], "why": "Quest 1849: native NPC, quest, item, monster and interactive catalogue; route reference https://www.dofuspourlesnoobs.com/il-a-fui-il-a-tout-compris.html. Eight-hour rotation windows inferred; exact official schedule unknown."},
+    {"objective": 12341, "quest": 1849, "kind": "click", "elements": [{"map": 179438082, "element": 509892}], "afterObjectives": [12340], "onlyGives": true, "gives": [{"item": 18787, "count": 1}], "stayOnMap": true, "requires": [{"item": 18785, "count": 1}], "why": "Quest 1849: native NPC, quest, item, monster and interactive catalogue; route reference https://www.dofuspourlesnoobs.com/il-a-fui-il-a-tout-compris.html. Eight-hour rotation windows inferred; exact official schedule unknown."},
+    {"objective": 12341, "quest": 1849, "kind": "click", "elements": [{"map": 179308548, "element": 509885}], "afterObjectives": [12340], "onlyGives": true, "gives": [{"item": 18788, "count": 1}], "stayOnMap": true, "requires": [{"item": 18785, "count": 1}], "why": "Quest 1849: native NPC, quest, item, monster and interactive catalogue; route reference https://www.dofuspourlesnoobs.com/il-a-fui-il-a-tout-compris.html. Eight-hour rotation windows inferred; exact official schedule unknown."},
+    {"objective": 12342, "quest": 1849, "kind": "order", "afterObjectives": [12341], "why": "Quest 1849: native NPC, quest, item, monster and interactive catalogue; route reference https://www.dofuspourlesnoobs.com/il-a-fui-il-a-tout-compris.html. Eight-hour rotation windows inferred; exact official schedule unknown."},
+    {"objective": 12343, "quest": 1849, "kind": "order", "afterObjectives": [12342], "why": "Quest 1849: native NPC, quest, item, monster and interactive catalogue; route reference https://www.dofuspourlesnoobs.com/il-a-fui-il-a-tout-compris.html. Eight-hour rotation windows inferred; exact official schedule unknown."},
+    {"objective": 12285, "quest": 1854, "kind": "order", "afterObjectives": [], "why": "Quest 1854 native quest, NPC, monster, item and map catalogue; walkthrough https://www.dofuspourlesnoobs.com/la-valse-des-manuels.html. Exact pursuit timeout not published; two minutes inferred."},
+    {"objective": 12287, "quest": 1854, "kind": "order", "afterObjectives": [12286], "why": "Quest 1854 native quest, NPC, monster, item and map catalogue; walkthrough https://www.dofuspourlesnoobs.com/la-valse-des-manuels.html. Exact pursuit timeout not published; two minutes inferred."},
+    {"objective": 12288, "quest": 1854, "kind": "beat", "map": 179309059, "monsters": [4853, 4854], "allMonsters": true, "afterObjectives": [12287], "why": "Quest 1854 native quest, NPC, monster, item and map catalogue; walkthrough https://www.dofuspourlesnoobs.com/la-valse-des-manuels.html. Exact pursuit timeout not published; two minutes inferred."},
+    {"objective": 12289, "quest": 1854, "kind": "order", "afterObjectives": [12288], "why": "Quest 1854 native quest, NPC, monster, item and map catalogue; walkthrough https://www.dofuspourlesnoobs.com/la-valse-des-manuels.html. Exact pursuit timeout not published; two minutes inferred."},
+    {"objective": 12291, "quest": 1854, "kind": "order", "afterObjectives": [12290], "why": "Quest 1854 native quest, NPC, monster, item and map catalogue; walkthrough https://www.dofuspourlesnoobs.com/la-valse-des-manuels.html. Exact pursuit timeout not published; two minutes inferred."},
+    {"objective": 12292, "quest": 1854, "kind": "order", "afterObjectives": [12291], "why": "Quest 1854 native quest, NPC, monster, item and map catalogue; walkthrough https://www.dofuspourlesnoobs.com/la-valse-des-manuels.html. Exact pursuit timeout not published; two minutes inferred."},
+    {"objective": 12293, "quest": 1854, "kind": "click", "elements": [{"map": 179573760, "element": 509884}], "afterObjectives": [12292], "stayOnMap": true, "why": "Quest 1854 native quest, NPC, monster, item and map catalogue; walkthrough https://www.dofuspourlesnoobs.com/la-valse-des-manuels.html. Exact pursuit timeout not published; two minutes inferred."},
+    {"objective": 12294, "quest": 1854, "kind": "order", "afterObjectives": [12293], "why": "Quest 1854 native quest, NPC, monster, item and map catalogue; walkthrough https://www.dofuspourlesnoobs.com/la-valse-des-manuels.html. Exact pursuit timeout not published; two minutes inferred."},
+    {"objective": 12296, "quest": 1854, "kind": "order", "afterObjectives": [12295], "why": "Quest 1854 native quest, NPC, monster, item and map catalogue; walkthrough https://www.dofuspourlesnoobs.com/la-valse-des-manuels.html. Exact pursuit timeout not published; two minutes inferred."},
+    {"objective": 12297, "quest": 1854, "kind": "objectives", "afterObjectives": [12296], "criterion": "Pm=179438083&PO=18772&DM>1,18772", "why": "Quest 1854 native quest, NPC, monster, item and map catalogue; walkthrough https://www.dofuspourlesnoobs.com/la-valse-des-manuels.html. Exact pursuit timeout not published; two minutes inferred."},
+    {"objective": 12298, "quest": 1854, "kind": "objectives", "afterObjectives": [12297], "criterion": "Pm=179438083&PO=18772&DM>1,18772&PO!18773", "why": "Quest 1854 native quest, NPC, monster, item and map catalogue; walkthrough https://www.dofuspourlesnoobs.com/la-valse-des-manuels.html. Exact pursuit timeout not published; two minutes inferred."},
+    {"objective": 12299, "quest": 1854, "kind": "order", "afterObjectives": [12298], "why": "Quest 1854 native quest, NPC, monster, item and map catalogue; walkthrough https://www.dofuspourlesnoobs.com/la-valse-des-manuels.html. Exact pursuit timeout not published; two minutes inferred."},
+    {"objective": 12243, "quest": 1850, "kind": "order", "afterObjectives": [], "why": "Quest 1850 native catalogue and walkthrough https://www.dofuspourlesnoobs.com/shyriiwook.html; initial investigation, WIP."},
+    {"objective": 12300, "quest": 1850, "kind": "order", "afterObjectives": [12243], "why": "Quest 1850 native catalogue and walkthrough https://www.dofuspourlesnoobs.com/shyriiwook.html; initial investigation, WIP."},
+    {"objective": 12301, "quest": 1850, "kind": "order", "afterObjectives": [12300], "why": "Quest 1850 native catalogue and walkthrough https://www.dofuspourlesnoobs.com/shyriiwook.html; initial investigation, WIP."},
+    {"objective": 12302, "quest": 1850, "kind": "order", "afterObjectives": [12301], "why": "Quest 1850 native catalogue and walkthrough https://www.dofuspourlesnoobs.com/shyriiwook.html; initial investigation, WIP."},
+    {"objective": 12303, "quest": 1850, "kind": "order", "afterObjectives": [12302], "why": "Quest 1850 native catalogue and walkthrough https://www.dofuspourlesnoobs.com/shyriiwook.html; initial investigation, WIP."},
+    {"objective": 12304, "quest": 1850, "kind": "order", "afterObjectives": [12303], "why": "Quest 1850 native catalogue and walkthrough https://www.dofuspourlesnoobs.com/shyriiwook.html; initial investigation, WIP."},
+    {"objective": 12305, "quest": 1850, "kind": "order", "afterObjectives": [12304], "anyOrder": true, "why": "Quest 1850 native catalogue and walkthrough https://www.dofuspourlesnoobs.com/shyriiwook.html. Inferred dialogue links and placements."},
+    {"objective": 12306, "quest": 1850, "kind": "order", "afterObjectives": [12305], "anyOrder": true, "gives": [{"item": 18766, "count": 9}], "why": "Quest 1850 native catalogue and walkthrough https://www.dofuspourlesnoobs.com/shyriiwook.html. Inferred dialogue links and placements."},
+    {"objective": 12307, "quest": 1850, "kind": "click", "elements": [{"map": 179308548, "element": 509893}], "afterObjectives": [12304], "anyOrder": true, "gives": [{"item": 18767, "count": 5}], "stayOnMap": true, "why": "Quest 1850 native catalogue and walkthrough https://www.dofuspourlesnoobs.com/shyriiwook.html. Inferred dialogue links and placements."},
+    {"objective": 12308, "quest": 1850, "kind": "order", "afterObjectives": [12305, 12306, 12307], "anyOrder": true, "why": "Quest 1850 native catalogue and walkthrough https://www.dofuspourlesnoobs.com/shyriiwook.html. Inferred dialogue links and placements."},
+    {"objective": 12309, "quest": 1850, "kind": "order", "afterObjectives": [12305, 12306, 12307], "anyOrder": true, "why": "Quest 1850 native catalogue and walkthrough https://www.dofuspourlesnoobs.com/shyriiwook.html. Inferred dialogue links and placements."},
+    {"objective": 12310, "quest": 1850, "kind": "order", "afterObjectives": [12305, 12306, 12307], "anyOrder": true, "why": "Quest 1850 native catalogue and walkthrough https://www.dofuspourlesnoobs.com/shyriiwook.html. Inferred dialogue links and placements."},
+    {"objective": 12311, "quest": 1850, "kind": "order", "afterObjectives": [12308, 12309, 12310], "why": "Quest 1850 native catalogue and walkthrough https://www.dofuspourlesnoobs.com/shyriiwook.html. Inferred dialogue links and placements."},
+    {"objective": 12312, "quest": 1850, "kind": "click", "elements": [{"map": 179308034, "element": 509878}], "afterObjectives": [12311], "requires": [{"item": 18769, "count": 1}], "spends": true, "stayOnMap": true, "why": "Quest 1850 native catalogue and walkthrough https://www.dofuspourlesnoobs.com/shyriiwook.html. Inferred dialogue links and placements."},
+    {"objective": 12313, "quest": 1850, "kind": "order", "afterObjectives": [12312], "why": "Quest 1850 native catalogue and walkthrough https://www.dofuspourlesnoobs.com/shyriiwook.html. Inferred dialogue links and placements."},
+    {"objective": 12314, "quest": 1850, "kind": "order", "afterObjectives": [12313], "why": "Quest 1850 native catalogue and walkthrough https://www.dofuspourlesnoobs.com/shyriiwook.html. Inferred dialogue links and placements."},
+    {"objective": 12317, "quest": 1850, "kind": "order", "afterObjectives": [12316], "why": "Quest 1850 native catalogue and walkthrough https://www.dofuspourlesnoobs.com/shyriiwook.html. Inferred dialogue links and placements."},
+    {"objective": 12319, "quest": 1850, "kind": "order", "afterObjectives": [12318], "why": "Quest 1850 native catalogue and walkthrough https://www.dofuspourlesnoobs.com/shyriiwook.html. Inferred dialogue links and placements."},
+    {"objective": 12320, "quest": 1850, "kind": "beat", "map": 180094976, "monsters": [4847, 4805, 4806, 4806, 4808], "afterObjectives": [12319], "allMonsters": true, "why": "Quest 1850 native catalogue and walkthrough https://www.dofuspourlesnoobs.com/shyriiwook.html. Inferred dialogue links and placements."},
+    {"objective": 12321, "quest": 1850, "kind": "order", "afterObjectives": [12320], "why": "Quest 1850 native catalogue and walkthrough https://www.dofuspourlesnoobs.com/shyriiwook.html. Inferred dialogue links and placements."},
+    {"objective": 12204, "quest": 1846, "kind": "order", "why": "Quest 1846 (Frais de porc inclus): native catalogue and walkthrough https://www.dofuspourlesnoobs.com/frais-de-porc-inclus.html. Conditional actor cells and dialogue edges inferred; native replay required.", "anyOrder": true},
+    {"objective": 12257, "quest": 1846, "kind": "order", "why": "Quest 1846 (Frais de porc inclus): native catalogue and walkthrough https://www.dofuspourlesnoobs.com/frais-de-porc-inclus.html. Conditional actor cells and dialogue edges inferred; native replay required.", "anyOrder": true},
+    {"objective": 12258, "quest": 1846, "kind": "order", "why": "Quest 1846 (Frais de porc inclus): native catalogue and walkthrough https://www.dofuspourlesnoobs.com/frais-de-porc-inclus.html. Conditional actor cells and dialogue edges inferred; native replay required.", "anyOrder": true},
+    {"objective": 12259, "quest": 1846, "kind": "order", "why": "Quest 1846 (Frais de porc inclus): native catalogue and walkthrough https://www.dofuspourlesnoobs.com/frais-de-porc-inclus.html. Conditional actor cells and dialogue edges inferred; native replay required.", "anyOrder": true},
+    {"objective": 12260, "quest": 1846, "kind": "order", "why": "Quest 1846 (Frais de porc inclus): native catalogue and walkthrough https://www.dofuspourlesnoobs.com/frais-de-porc-inclus.html. Conditional actor cells and dialogue edges inferred; native replay required.", "anyOrder": true},
+    {"objective": 12261, "quest": 1846, "kind": "order", "why": "Quest 1846 (Frais de porc inclus): native catalogue and walkthrough https://www.dofuspourlesnoobs.com/frais-de-porc-inclus.html. Conditional actor cells and dialogue edges inferred; native replay required.", "anyOrder": true},
+    {"objective": 12262, "quest": 1846, "kind": "order", "why": "Quest 1846 (Frais de porc inclus): native catalogue and walkthrough https://www.dofuspourlesnoobs.com/frais-de-porc-inclus.html. Conditional actor cells and dialogue edges inferred; native replay required.", "afterObjectives": [12204, 12257, 12258, 12259, 12260, 12261]},
+    {"objective": 12263, "quest": 1846, "kind": "order", "why": "Quest 1846 (Frais de porc inclus): native catalogue and walkthrough https://www.dofuspourlesnoobs.com/frais-de-porc-inclus.html. Conditional actor cells and dialogue edges inferred; native replay required.", "afterObjectives": [12262]},
+    {"objective": 12264, "quest": 1846, "kind": "click", "why": "Quest 1846 (Frais de porc inclus): native catalogue and walkthrough https://www.dofuspourlesnoobs.com/frais-de-porc-inclus.html. Conditional actor cells and dialogue edges inferred; native replay required.", "elements": [{"map": 212730374, "element": 521863}], "afterObjectives": [12263], "stayOnMap": true},
+    {"objective": 12265, "quest": 1846, "kind": "order", "why": "Quest 1846 (Frais de porc inclus): native catalogue and walkthrough https://www.dofuspourlesnoobs.com/frais-de-porc-inclus.html. Conditional actor cells and dialogue edges inferred; native replay required.", "afterObjectives": [12264]},
+    {"objective": 12266, "quest": 1846, "kind": "beat", "why": "Quest 1846 (Frais de porc inclus): native catalogue and walkthrough https://www.dofuspourlesnoobs.com/frais-de-porc-inclus.html. Conditional actor cells and dialogue edges inferred; native replay required.", "map": 212730374, "monsters": [4835, 4836], "allMonsters": true, "afterObjectives": [12265]},
+    {"objective": 12267, "quest": 1846, "kind": "order", "why": "Quest 1846 (Frais de porc inclus): native catalogue and walkthrough https://www.dofuspourlesnoobs.com/frais-de-porc-inclus.html. Conditional actor cells and dialogue edges inferred; native replay required.", "afterObjectives": [12266]},
+    {"objective": 12268, "quest": 1846, "kind": "order", "why": "Quest 1846 (Frais de porc inclus): native catalogue and walkthrough https://www.dofuspourlesnoobs.com/frais-de-porc-inclus.html. Conditional actor cells and dialogue edges inferred; native replay required.", "afterObjectives": [12267], "anyOrder": true},
+    {"objective": 12269, "quest": 1846, "kind": "order", "why": "Quest 1846 (Frais de porc inclus): native catalogue and walkthrough https://www.dofuspourlesnoobs.com/frais-de-porc-inclus.html. Conditional actor cells and dialogue edges inferred; native replay required.", "afterObjectives": [12267], "anyOrder": true},
+    {"objective": 12270, "quest": 1846, "kind": "order", "why": "Quest 1846 (Frais de porc inclus): native catalogue and walkthrough https://www.dofuspourlesnoobs.com/frais-de-porc-inclus.html. Conditional actor cells and dialogue edges inferred; native replay required.", "afterObjectives": [12267], "anyOrder": true},
+    {"objective": 12271, "quest": 1846, "kind": "order", "why": "Quest 1846 (Frais de porc inclus): native catalogue and walkthrough https://www.dofuspourlesnoobs.com/frais-de-porc-inclus.html. Conditional actor cells and dialogue edges inferred; native replay required.", "afterObjectives": [12267], "anyOrder": true},
+    {"objective": 12272, "quest": 1846, "kind": "click", "why": "Quest 1846 (Frais de porc inclus): native catalogue and walkthrough https://www.dofuspourlesnoobs.com/frais-de-porc-inclus.html. Conditional actor cells and dialogue edges inferred; native replay required.", "elements": [{"map": 212730374, "element": 521864}], "afterObjectives": [12268, 12269, 12270, 12271], "requires": [{"item": 18745, "count": 1}], "stayOnMap": false},
+    {"objective": 12273, "quest": 1846, "kind": "order", "why": "Quest 1846 (Frais de porc inclus): native catalogue and walkthrough https://www.dofuspourlesnoobs.com/frais-de-porc-inclus.html. Conditional actor cells and dialogue edges inferred; native replay required.", "afterObjectives": [12272]},
+    {"objective": 12344, "quest": 1846, "kind": "use", "why": "Quest 1846 (Frais de porc inclus): native catalogue and walkthrough https://www.dofuspourlesnoobs.com/frais-de-porc-inclus.html. Conditional actor cells and dialogue edges inferred; native replay required.", "afterObjectives": [12273]},
+    {"objective": 12345, "quest": 1846, "kind": "order", "why": "Quest 1846 (Frais de porc inclus): native catalogue and walkthrough https://www.dofuspourlesnoobs.com/frais-de-porc-inclus.html. Conditional actor cells and dialogue edges inferred; native replay required.", "afterObjectives": [12344]},
+    {"objective": 12346, "quest": 1846, "kind": "order", "why": "Quest 1846 (Frais de porc inclus): native catalogue and walkthrough https://www.dofuspourlesnoobs.com/frais-de-porc-inclus.html. Conditional actor cells and dialogue edges inferred; native replay required.", "afterObjectives": [12345]},
+    {"objective": 12347, "quest": 1846, "kind": "order", "why": "Quest 1846 (Frais de porc inclus): native catalogue and walkthrough https://www.dofuspourlesnoobs.com/frais-de-porc-inclus.html. Conditional actor cells and dialogue edges inferred; native replay required.", "afterObjectives": [12346]},
+    {"objective": 12348, "quest": 1846, "kind": "order", "why": "Quest 1846 (Frais de porc inclus): native catalogue and walkthrough https://www.dofuspourlesnoobs.com/frais-de-porc-inclus.html. Conditional actor cells and dialogue edges inferred; native replay required.", "afterObjectives": [12347]},
   {
    "objective": 10419,
    "quest": 1699,
@@ -16689,6 +16795,674 @@
    "kind": "click",
    "elements": [{"map": 56885760, "element": 480691}],
    "why": "«Inspeccionar las tuberías» (886026): the pipe on [-59,-71] (Dofus pour les noobs («Qu'est-ce qu'on a fait des tuyaux ?»): «cliquez sur le tuyau»). INFERRED: the element (the map's only interactive without a skill, graphic 31326)."
+  },
+  {
+      "afterObjectives": [
+        18931
+      ],
+      "kind": "beat",
+      "map": 88083730,
+      "monsters": [
+        7391
+      ],
+      "objective": 18932,
+      "quest": 2487,
+      "why": "Win the first escort battle; the scripted fight requires the ally to survive."
+    },
+  {
+      "afterObjectives": [
+        18933
+      ],
+      "kind": "beat",
+      "map": 88085777,
+      "monsters": [
+        7393
+      ],
+      "objective": 18934,
+      "quest": 2487,
+      "why": "Win the second escort battle; the scripted fight requires the ally to survive."
+    },
+  {
+      "afterObjectives": [
+        18938
+      ],
+      "elements": [
+        {
+          "element": 534911,
+          "map": 206831621
+        }
+      ],
+      "kind": "click",
+      "objective": 18987,
+      "quest": 2487,
+      "why": "Candidate hut prop from map catalogue (cell 88); exact graphic needs native confirmation."
+    },
+  {
+      "afterObjectives": [
+        18987
+      ],
+      "anyOrder": true,
+      "kind": "order",
+      "objective": 18939,
+      "quest": 2487,
+      "why": "Independent regional ingredient delivery."
+    },
+  {
+      "afterObjectives": [
+        18987
+      ],
+      "anyOrder": true,
+      "kind": "order",
+      "objective": 18940,
+      "quest": 2487,
+      "why": "Independent regional ingredient delivery."
+    },
+  {
+      "afterObjectives": [
+        18987
+      ],
+      "anyOrder": true,
+      "kind": "order",
+      "objective": 18941,
+      "quest": 2487,
+      "why": "Independent regional ingredient delivery."
+    },
+  {
+      "afterObjectives": [
+        18987
+      ],
+      "anyOrder": true,
+      "kind": "order",
+      "objective": 18942,
+      "quest": 2487,
+      "why": "Independent regional ingredient delivery."
+    },
+  {
+      "afterObjectives": [
+        18987
+      ],
+      "anyOrder": true,
+      "kind": "order",
+      "objective": 18943,
+      "quest": 2487,
+      "why": "Independent regional ingredient delivery."
+    },
+  {
+      "afterObjectives": [
+        18987
+      ],
+      "anyOrder": true,
+      "kind": "order",
+      "objective": 18944,
+      "quest": 2487,
+      "why": "Independent regional ingredient delivery."
+    },
+  {
+      "afterObjectives": [
+        18948
+      ],
+      "kind": "beat",
+      "map": 88083730,
+      "monsters": [
+        7397
+      ],
+      "objective": 18949,
+      "quest": 2487,
+      "why": "Defeat the garden gnome in its solo scripted fight."
+    },
+  {
+      "afterObjectives": [
+        18953
+      ],
+      "criterion": "Ue=-2488001",
+      "elements": [
+        {
+          "element": 534954,
+          "map": 183763978
+        }
+      ],
+      "kind": "click",
+      "objective": 18954,
+      "quest": 2488,
+      "requires": [
+        {
+          "count": 1,
+          "item": 13366
+        }
+      ],
+      "why": "Protector book interaction requires a lunar pebble. Candidate central prop 534954 must be visually verified."
+    },
+  {
+      "afterObjectives": [
+        18955
+      ],
+      "anyOrder": true,
+      "kind": "order",
+      "objective": 18956,
+      "quest": 2488,
+      "why": "Protector sigils may be acquired in independent order."
+    },
+  {
+      "afterObjectives": [
+        18955
+      ],
+      "anyOrder": true,
+      "kind": "order",
+      "objective": 18957,
+      "quest": 2488,
+      "why": "Protector sigils may be acquired in independent order."
+    },
+  {
+      "afterObjectives": [
+        18955
+      ],
+      "anyOrder": true,
+      "kind": "order",
+      "objective": 18958,
+      "quest": 2488,
+      "why": "Protector sigils may be acquired in independent order."
+    },
+  {
+      "afterObjectives": [
+        18955
+      ],
+      "anyOrder": true,
+      "kind": "order",
+      "objective": 18959,
+      "quest": 2488,
+      "why": "Protector sigils may be acquired in independent order."
+    },
+  {
+      "afterObjectives": [
+        18955
+      ],
+      "anyOrder": true,
+      "kind": "order",
+      "objective": 18960,
+      "quest": 2488,
+      "why": "Protector sigils may be acquired in independent order."
+    },
+  {
+      "afterObjectives": [
+        18955
+      ],
+      "anyOrder": true,
+      "kind": "beat",
+      "objective": 18961,
+      "quest": 2488,
+      "why": "Nidas victory records only the witness mark; Sumens must still award the sigil by dialogue. A soul-stone arena victory cannot satisfy fightMaps.",
+      "monster": 3648,
+      "map": 129500160,
+      "fightMaps": [
+        129500160
+      ],
+      "marks": -2488097
+    },
+  {
+      "afterObjectives": [
+        18955
+      ],
+      "anyOrder": true,
+      "kind": "order",
+      "objective": 18962,
+      "quest": 2488,
+      "why": "Protector sigils may be acquired in independent order."
+    },
+  {
+      "afterObjectives": [
+        18955
+      ],
+      "anyOrder": true,
+      "kind": "order",
+      "objective": 18963,
+      "quest": 2488,
+      "why": "Protector sigils may be acquired in independent order."
+    },
+  {
+      "afterObjectives": [
+        18955
+      ],
+      "anyOrder": true,
+      "kind": "order",
+      "objective": 18964,
+      "quest": 2488,
+      "why": "Protector sigils may be acquired in independent order."
+    },
+  {
+      "afterObjectives": [
+        18955
+      ],
+      "anyOrder": true,
+      "kind": "order",
+      "objective": 18965,
+      "quest": 2488,
+      "why": "Protector sigils may be acquired in independent order."
+    },
+  {
+      "afterObjectives": [
+        18955
+      ],
+      "anyOrder": true,
+      "kind": "order",
+      "objective": 18966,
+      "quest": 2488,
+      "why": "Protector sigils may be acquired in independent order."
+    },
+  {
+      "quest": 2488,
+      "objective": 18967,
+      "kind": "order",
+      "afterObjectives": [
+        18956,
+        18957,
+        18958,
+        18959,
+        18960,
+        18961,
+        18962,
+        18963,
+        18964,
+        18965,
+        18966
+      ],
+      "why": "All eleven protector objectives precede the forge; Maimane validates the crafted shield in the final forge dialogue."
+    },
+  {
+      "objective": 18969,
+      "quest": 2488,
+      "kind": "order",
+      "why": "Restoration from native 3.6.10.11 catalogue and https://www.dofuspourlesnoobs.com/flovoraison.html; dialogue links and NPC cells inferred until live replay.",
+      "afterObjectives": [
+        18968
+      ]
+    },
+  {
+      "objective": 18977,
+      "quest": 2489,
+      "kind": "enter",
+      "why": "Restoration from native 3.6.10.11 catalogue and https://www.dofuspourlesnoobs.com/flovoraison.html; dialogue links and NPC cells inferred until live replay.",
+      "map": 232259586,
+      "overridesMap": true,
+      "requires": [
+        {
+          "item": 27803,
+          "count": 1
+        }
+      ]
+    },
+  {
+      "objective": 18978,
+      "quest": 2489,
+      "kind": "order",
+      "why": "Restoration from native 3.6.10.11 catalogue and https://www.dofuspourlesnoobs.com/flovoraison.html; dialogue links and NPC cells inferred until live replay.",
+      "afterObjectives": [
+        18977
+      ]
+    },
+  {
+      "objective": 18979,
+      "quest": 2489,
+      "kind": "order",
+      "why": "Restoration from native 3.6.10.11 catalogue and https://www.dofuspourlesnoobs.com/flovoraison.html; dialogue links and NPC cells inferred until live replay.",
+      "afterObjectives": [
+        18978
+      ],
+      "anyOrder": true
+    },
+  {
+      "objective": 18980,
+      "quest": 2489,
+      "kind": "order",
+      "why": "Restoration from native 3.6.10.11 catalogue and https://www.dofuspourlesnoobs.com/flovoraison.html; dialogue links and NPC cells inferred until live replay.",
+      "afterObjectives": [
+        18978
+      ],
+      "anyOrder": true
+    },
+  {
+      "objective": 18981,
+      "quest": 2489,
+      "kind": "beat",
+      "why": "Restoration from native 3.6.10.11 catalogue and https://www.dofuspourlesnoobs.com/flovoraison.html; dialogue links and NPC cells inferred until live replay.",
+      "afterObjectives": [
+        18978
+      ],
+      "anyOrder": true,
+      "monster": 7210,
+      "map": 223875072,
+      "fightMaps": [
+        223875072
+      ],
+      "marks": -2489129
+    },
+  {
+      "objective": 18982,
+      "quest": 2489,
+      "kind": "click",
+      "why": "Restoration from native 3.6.10.11 catalogue and https://www.dofuspourlesnoobs.com/flovoraison.html; dialogue links and NPC cells inferred until live replay.",
+      "afterObjectives": [
+        18979,
+        18980,
+        18981
+      ],
+      "elements": [
+        {
+          "map": 232259586,
+          "element": 535044
+        }
+      ],
+      "criterion": "Ue=-2489102",
+      "requires": [
+        {
+          "item": 27803,
+          "count": 1
+        },
+        {
+          "item": 29165,
+          "count": 4
+        }
+      ],
+      "worn": [
+        {
+          "item": 694,
+          "count": 1
+        },
+        {
+          "item": 739,
+          "count": 1
+        }
+      ],
+      "spends": true
+    },
+  {
+      "objective": 18983,
+      "quest": 2489,
+      "kind": "order",
+      "why": "Restoration from native 3.6.10.11 catalogue and https://www.dofuspourlesnoobs.com/flovoraison.html; dialogue links and NPC cells inferred until live replay.",
+      "afterObjectives": [
+        18982
+      ]
+    },
+  {
+      "objective": 18984,
+      "quest": 2489,
+      "kind": "objectives",
+      "why": "Restoration from native 3.6.10.11 catalogue and https://www.dofuspourlesnoobs.com/flovoraison.html; dialogue links and NPC cells inferred until live replay.",
+      "afterObjectives": [
+        18983,
+        18975
+      ]
+    },
+  {
+      "objective": 18970,
+      "quest": 2488,
+      "kind": "objectives",
+      "why": "Restoration from native 3.6.10.11 catalogue and https://www.dofuspourlesnoobs.com/flovoraison.html; dialogue links and NPC cells inferred until live replay.",
+      "afterObjectives": [
+        18969,
+        18983
+      ],
+      "criterion": "PO=29134"
+    },
+  {
+      "objective": 18971,
+      "quest": 2488,
+      "kind": "click",
+      "why": "Restoration from native 3.6.10.11 catalogue and https://www.dofuspourlesnoobs.com/flovoraison.html; dialogue links and NPC cells inferred until live replay.",
+      "afterObjectives": [
+        18970
+      ],
+      "elements": [
+        {
+          "map": 183763970,
+          "element": 534988
+        }
+      ],
+      "requires": [
+        {
+          "item": 29134,
+          "count": 1
+        }
+      ],
+      "spends": true,
+      "gives": [
+        {
+          "item": 29135,
+          "count": 1
+        }
+      ]
+    },
+  {
+      "objective": 18972,
+      "quest": 2488,
+      "kind": "order",
+      "afterObjectives": [
+        18971
+      ],
+      "why": "Draft reconstruction: native 3.6.10.11 catalogue and Dofus Pour Les Noobs, Qui nous protege du Protecteur partie 2. Requires native replay."
+    },
+  {
+      "objective": 18973,
+      "quest": 2488,
+      "kind": "order",
+      "afterObjectives": [
+        18972
+      ],
+      "why": "Draft reconstruction: native 3.6.10.11 catalogue and Dofus Pour Les Noobs, Qui nous protege du Protecteur partie 2. Requires native replay."
+    },
+  {
+      "objective": 18974,
+      "quest": 2488,
+      "kind": "order",
+      "afterObjectives": [
+        18973
+      ],
+      "why": "Draft reconstruction: native 3.6.10.11 catalogue and Dofus Pour Les Noobs, Qui nous protege du Protecteur partie 2. Requires native replay."
+    },
+  {
+      "objective": 18975,
+      "quest": 2488,
+      "kind": "order",
+      "afterObjectives": [
+        18974
+      ],
+      "why": "Draft reconstruction: native 3.6.10.11 catalogue and Dofus Pour Les Noobs, Qui nous protege du Protecteur partie 2. Requires native replay."
+    },
+  {"objective": 8410, "quest": 1495, "kind": "gather", "item": 15292, "why": "DPLN Un morceau de roi: defeat King Nidas for his nose hair. Client monster 3648 drop 3353 already awards 15292 at 100% while quest 1495 is active. No extra item grant."},
+  {"objective": 8392, "quest": 1492, "kind": "enter", "map": 131862017, "afterObjectives": [8391], "why": "Client objective 8392 and DPLN: locate Richard at [-9,-6]."},
+  {"objective": 8395, "quest": 1493, "kind": "enter", "map": 131859969, "afterObjectives": [8394], "why": "DPLN: rendezvous in the abandoned mine [-8,-4]."},
+  {"objective": 8396, "quest": 1493, "kind": "order", "anyOrder": true, "afterObjectives": [8395], "why": "Meet all three bandits in any order before confronting them."},
+  {"objective": 8397, "quest": 1493, "kind": "order", "anyOrder": true, "afterObjectives": [8395], "why": "Meet all three bandits in any order before confronting them."},
+  {"objective": 8398, "quest": 1493, "kind": "order", "anyOrder": true, "afterObjectives": [8395], "why": "Meet all three bandits in any order before confronting them."},
+  {"objective": 8404, "quest": 1494, "kind": "click", "anyOrder": true, "elements": [{"map": 129368579, "element": 485015}], "requires": [{"item": 15289, "count": 1}], "why": "DPLN: check all five barrels in any order; client graphic 45637."},
+  {"objective": 8405, "quest": 1494, "kind": "click", "anyOrder": true, "elements": [{"map": 130285568, "element": 485016}], "requires": [{"item": 15289, "count": 1}], "why": "DPLN: check all five barrels in any order; client graphic 45637."},
+  {"objective": 8406, "quest": 1494, "kind": "click", "anyOrder": true, "elements": [{"map": 130547712, "element": 485017}], "requires": [{"item": 15289, "count": 1}], "why": "DPLN: check all five barrels in any order; client graphic 45637."},
+  {"objective": 8407, "quest": 1494, "kind": "click", "anyOrder": true, "elements": [{"map": 128975874, "element": 485018}], "requires": [{"item": 15289, "count": 1}], "why": "DPLN: check all five barrels in any order; client graphic 45637."},
+  {"objective": 8408, "quest": 1494, "kind": "beat", "anyOrder": true, "monster": 3677, "map": 129761538, "elements": [{"map": 129761538, "element": 485019}], "requires": [{"item": 15289, "count": 1}], "why": "Client drop 15290 is guaranteed on Faussaire Mechant while quest active. One guaranteed encounter at this barrel is a provisional substitute for the unmeasured random ambushes."},
+  {"objective": 8414, "quest": 1496, "kind": "order", "anyOrder": true, "afterObjectives": [8413], "why": "DPLN: investigate the confrerie leaders independently."},
+  {"objective": 8416, "quest": 1496, "kind": "order", "anyOrder": true, "afterObjectives": [8413], "why": "DPLN: investigate the confrerie leaders independently."},
+  {"objective": 8417, "quest": 1496, "kind": "order", "anyOrder": true, "afterObjectives": [8413], "why": "DPLN: investigate the confrerie leaders independently."},
+  {"objective": 8415, "quest": 1496, "kind": "beat", "anyOrder": true, "monster": 3681, "map": 129368578, "afterObjectives": [8413], "why": "Paperus must be defeated; not merely greeted."},
+  {"objective": 15075, "quest": 2085, "kind": "reply", "npc": 4820, "map": 88081174, "replies": [46926], "why": "Crocuzko quest 2085: native 3.6.10.11 IDs and Dofus pour les noobs, Perdu dans le temps. Dialogue ordering and unmeasured actor cells inferred; native replay required."},
+  {"objective": 15076, "quest": 2085, "kind": "reply", "afterObjectives": [15075], "npc": 4964, "map": 191105026, "replies": [46966], "why": "Crocuzko quest 2085: native 3.6.10.11 IDs and Dofus pour les noobs, Perdu dans le temps. Dialogue ordering and unmeasured actor cells inferred; native replay required."},
+  {"objective": 15077, "quest": 2085, "kind": "order", "afterObjectives": [15076], "npc": 726, "map": 192937988, "why": "Crocuzko quest 2085: native 3.6.10.11 IDs and Dofus pour les noobs, Perdu dans le temps. Dialogue ordering and unmeasured actor cells inferred; native replay required."},
+  {"objective": 15078, "quest": 2085, "kind": "order", "afterObjectives": [15077], "npc": 4965, "map": 192416778, "overridesMap": true, "why": "Crocuzko quest 2085: native 3.6.10.11 IDs and Dofus pour les noobs, Perdu dans le temps. Dialogue ordering and unmeasured actor cells inferred; native replay required."},
+  {"objective": 15079, "quest": 2085, "kind": "click", "afterObjectives": [15078], "elements": [{"map": 192416778, "element": 517279}], "gives": [{"item": 21193, "count": 1}], "why": "Crocuzko quest 2085: native 3.6.10.11 IDs and Dofus pour les noobs, Perdu dans le temps. Dialogue ordering and unmeasured actor cells inferred; native replay required."},
+  {"objective": 15080, "quest": 2085, "kind": "read", "afterObjectives": [15079], "item": 21193, "why": "Crocuzko quest 2085: native 3.6.10.11 IDs and Dofus pour les noobs, Perdu dans le temps. Dialogue ordering and unmeasured actor cells inferred; native replay required."},
+  {"objective": 15081, "quest": 2085, "kind": "order", "afterObjectives": [15080], "npc": 4965, "map": 192416778, "why": "Crocuzko quest 2085: native 3.6.10.11 IDs and Dofus pour les noobs, Perdu dans le temps. Dialogue ordering and unmeasured actor cells inferred; native replay required."},
+  {"objective": 15082, "quest": 2085, "kind": "enter", "afterObjectives": [15081], "map": 190840837, "anyOrder": true, "why": "Crocuzko quest 2085: native 3.6.10.11 IDs and Dofus pour les noobs, Perdu dans le temps. Dialogue ordering and unmeasured actor cells inferred; native replay required."},
+  {"objective": 15083, "quest": 2085, "kind": "click", "afterObjectives": [15082], "elements": [{"map": 190840837, "element": 517288}], "gives": [{"item": 21214, "count": 1}], "anyOrder": true, "why": "Crocuzko quest 2085: native 3.6.10.11 IDs and Dofus pour les noobs, Perdu dans le temps. Dialogue ordering and unmeasured actor cells inferred; native replay required."},
+  {"objective": 15084, "quest": 2085, "kind": "reply", "afterObjectives": [15081], "npc": 1901, "map": 103548416, "replies": [46937], "anyOrder": true, "why": "Crocuzko quest 2085: native 3.6.10.11 IDs and Dofus pour les noobs, Perdu dans le temps. Dialogue ordering and unmeasured actor cells inferred; native replay required."},
+  {"objective": 15085, "quest": 2085, "kind": "click", "afterObjectives": [15084], "elements": [{"map": 190841347, "element": 517298}], "showsNpc": 4966, "anyOrder": true, "why": "Crocuzko quest 2085: native 3.6.10.11 IDs and Dofus pour les noobs, Perdu dans le temps. Dialogue ordering and unmeasured actor cells inferred; native replay required."},
+  {"objective": 15086, "quest": 2085, "kind": "reply", "afterObjectives": [15085], "npc": 4966, "map": 190841347, "replies": [46932], "anyOrder": true, "why": "Crocuzko quest 2085: native 3.6.10.11 IDs and Dofus pour les noobs, Perdu dans le temps. Dialogue ordering and unmeasured actor cells inferred; native replay required."},
+  {"objective": 15087, "quest": 2085, "kind": "order", "afterObjectives": [15086], "monster": 5824, "map": 190841347, "anyOrder": true, "why": "Crocuzko quest 2085: native 3.6.10.11 IDs and Dofus pour les noobs, Perdu dans le temps. Dialogue ordering and unmeasured actor cells inferred; native replay required."},
+  {"objective": 15088, "quest": 2085, "kind": "reply", "afterObjectives": [15083, 15087], "npc": 4964, "map": 191105026, "replies": [46972], "requires": [{"item": 21214, "count": 1}, {"item": 21250, "count": 1}], "why": "Crocuzko quest 2085: native 3.6.10.11 IDs and Dofus pour les noobs, Perdu dans le temps. Dialogue ordering and unmeasured actor cells inferred; native replay required."},
+  {"objective": 15089, "quest": 2085, "kind": "order", "afterObjectives": [15088], "npc": 4964, "map": 191105026, "why": "Crocuzko quest 2085: native 3.6.10.11 IDs and Dofus pour les noobs, Perdu dans le temps. Dialogue ordering and unmeasured actor cells inferred; native replay required."},
+  {"objective": 15090, "quest": 2085, "kind": "order", "afterObjectives": [15089], "npc": 4963, "map": 196086794, "why": "Crocuzko quest 2085: native 3.6.10.11 IDs and Dofus pour les noobs, Perdu dans le temps. Dialogue ordering and unmeasured actor cells inferred; native replay required."},
+  {"objective": 15091, "quest": 2085, "kind": "beat", "afterObjectives": [15090], "monster": 5826, "map": 196086794, "why": "Crocuzko quest 2085: native 3.6.10.11 IDs and Dofus pour les noobs, Perdu dans le temps. Dialogue ordering and unmeasured actor cells inferred; native replay required."},
+  {"objective": 15092, "quest": 2085, "kind": "order", "afterObjectives": [15091], "npc": 4963, "map": 196086794, "why": "Crocuzko quest 2085: native 3.6.10.11 IDs and Dofus pour les noobs, Perdu dans le temps. Dialogue ordering and unmeasured actor cells inferred; native replay required."},
+  {"objective": 15093, "quest": 2085, "kind": "order", "afterObjectives": [15092], "npc": 4964, "map": 196085770, "why": "Crocuzko quest 2085: native 3.6.10.11 IDs and Dofus pour les noobs, Perdu dans le temps. Dialogue ordering and unmeasured actor cells inferred; native replay required."},
+  {"objective": 15142, "quest": 2090, "kind": "reply", "replies": [47425], "requires": [{"item": 21307, "count": 1}], "props": [{"map": 198447106, "element": 517391}], "why": "Show the correctly prepared repellent to the NPC, not merely inspect the rock."},
+  {"objective": 15143, "quest": 2090, "kind": "click", "elements": [{"map": 198575104, "element": 517392}], "skillName": 72, "requires": [{"item": 21307, "count": 1}], "afterObjectives": [15142], "anyOrder": true, "why": "Treat this distinct clutch of eggs, with repellent in hand; native placement inferred from map props and guide."},
+  {"objective": 15144, "quest": 2090, "kind": "click", "elements": [{"map": 198575106, "element": 517393}], "skillName": 72, "requires": [{"item": 21307, "count": 1}], "afterObjectives": [15142], "anyOrder": true, "why": "Treat this distinct clutch of eggs, with repellent in hand; native placement inferred from map props and guide."},
+  {"objective": 15145, "quest": 2090, "kind": "click", "elements": [{"map": 198443266, "element": 517396}], "skillName": 72, "requires": [{"item": 21307, "count": 1}], "afterObjectives": [15142], "anyOrder": true, "why": "Treat this distinct clutch of eggs, with repellent in hand; native placement inferred from map props and guide."},
+  {"objective": 15146, "quest": 2090, "kind": "click", "elements": [{"map": 198446338, "element": 517394}], "skillName": 72, "requires": [{"item": 21307, "count": 1}], "afterObjectives": [15142], "anyOrder": true, "why": "Treat this distinct clutch of eggs, with repellent in hand; native placement inferred from map props and guide."},
+  {"objective": 15147, "quest": 2090, "kind": "click", "elements": [{"map": 198447104, "element": 517403}], "skillName": 72, "requires": [{"item": 21307, "count": 1}], "afterObjectives": [15142], "anyOrder": true, "why": "Treat this distinct clutch of eggs, with repellent in hand; native placement inferred from map props and guide."},
+  {"objective": 15148, "quest": 2090, "kind": "order", "afterObjectives": [15143, 15144, 15145, 15146, 15147], "requires": [{"item": 21307, "count": 1}], "why": "Final report, only after all five clutches; the NPC takes the remaining vial and the normal step pays the reward."},
+  {"objective": 15095, "quest": 2086, "kind": "click", "stayOnMap": true, "elements": [{"map": 197918724, "element": 517388}], "why": "Crocuzko quest 2086: native quest catalogue, NPC messages and replies, WorldGraph and Dofus pour les noobs (Plongee dans un bain de sang, 2026-10-06). Actor cells and dialogue linking inferred; native replay required."},
+  {"objective": 15096, "quest": 2086, "kind": "use", "afterObjectives": [15095], "requires": [{"item": 21238, "count": 1}, {"item": 21240, "count": 1}], "why": "Crocuzko quest 2086: native quest catalogue, NPC messages and replies, WorldGraph and Dofus pour les noobs (Plongee dans un bain de sang, 2026-10-06). Actor cells and dialogue linking inferred; native replay required."},
+  {"objective": 15097, "quest": 2086, "kind": "reply", "replies": [47115], "map": 197919744, "afterObjectives": [15096], "requires": [{"item": 21238, "count": 1}, {"item": 21240, "count": 1}], "why": "Crocuzko quest 2086: native quest catalogue, NPC messages and replies, WorldGraph and Dofus pour les noobs (Plongee dans un bain de sang, 2026-10-06). Actor cells and dialogue linking inferred; native replay required."},
+  {"objective": 15098, "quest": 2086, "kind": "order", "afterObjectives": [15097], "why": "Crocuzko quest 2086: native quest catalogue, NPC messages and replies, WorldGraph and Dofus pour les noobs (Plongee dans un bain de sang, 2026-10-06). Actor cells and dialogue linking inferred; native replay required."},
+  {"objective": 15099, "quest": 2086, "kind": "beat", "map": 197918722, "monsters": [5851, 5852, 5853, 5854], "afterObjectives": [15098], "why": "Crocuzko quest 2086: native quest catalogue, NPC messages and replies, WorldGraph and Dofus pour les noobs (Plongee dans un bain de sang, 2026-10-06). Actor cells and dialogue linking inferred; native replay required."},
+  {"objective": 15100, "quest": 2086, "kind": "order", "afterObjectives": [15099], "why": "Crocuzko quest 2086: native quest catalogue, NPC messages and replies, WorldGraph and Dofus pour les noobs (Plongee dans un bain de sang, 2026-10-06). Actor cells and dialogue linking inferred; native replay required."},
+  {"objective": 15101, "quest": 2086, "kind": "order", "afterObjectives": [15100], "why": "Crocuzko quest 2086: native quest catalogue, NPC messages and replies, WorldGraph and Dofus pour les noobs (Plongee dans un bain de sang, 2026-10-06). Actor cells and dialogue linking inferred; native replay required."},
+  {"objective": 15102, "quest": 2086, "kind": "order", "afterObjectives": [15101], "why": "Crocuzko quest 2086: native quest catalogue, NPC messages and replies, WorldGraph and Dofus pour les noobs (Plongee dans un bain de sang, 2026-10-06). Actor cells and dialogue linking inferred; native replay required."},
+  {"objective": 15103, "quest": 2086, "kind": "beat", "map": 198445056, "monsters": [5851, 5852, 5853, 5854], "afterObjectives": [15102], "why": "Crocuzko quest 2086: native quest catalogue, NPC messages and replies, WorldGraph and Dofus pour les noobs (Plongee dans un bain de sang, 2026-10-06). Actor cells and dialogue linking inferred; native replay required."},
+  {"objective": 15104, "quest": 2086, "kind": "order", "afterObjectives": [15103], "why": "Crocuzko quest 2086: native quest catalogue, NPC messages and replies, WorldGraph and Dofus pour les noobs (Plongee dans un bain de sang, 2026-10-06). Actor cells and dialogue linking inferred; native replay required."},
+  {"objective": 15105, "quest": 2086, "kind": "order", "afterObjectives": [15104], "why": "Crocuzko quest 2086: native quest catalogue, NPC messages and replies, WorldGraph and Dofus pour les noobs (Plongee dans un bain de sang, 2026-10-06). Actor cells and dialogue linking inferred; native replay required."},
+  {"objective": 15127, "quest": 2086, "kind": "reply", "map": 197918722, "replies": [47127], "afterObjectives": [15105], "why": "Crocuzko quest 2086: native quest catalogue, NPC messages and replies, WorldGraph and Dofus pour les noobs (Plongee dans un bain de sang, 2026-10-06). Actor cells and dialogue linking inferred; native replay required."},
+  {"objective": 15107, "quest": 2086, "kind": "reply", "map": 197918722, "replies": [47141], "afterObjectives": [15127], "why": "Crocuzko quest 2086: native quest catalogue, NPC messages and replies, WorldGraph and Dofus pour les noobs (Plongee dans un bain de sang, 2026-10-06). Actor cells and dialogue linking inferred; native replay required."},
+  {"objective": 15108, "quest": 2086, "kind": "order", "afterObjectives": [15107], "why": "Crocuzko quest 2086: native quest catalogue, NPC messages and replies, WorldGraph and Dofus pour les noobs (Plongee dans un bain de sang, 2026-10-06). Actor cells and dialogue linking inferred; native replay required."},
+  {"objective": 15111, "quest": 2087, "kind": "order", "map": 198709250, "afterObjectives": [15110], "why": "Quest 2087 (Le sens du sacrifice): local 3.6.10.11 quest catalogue and native NPC/interactive IDs; walkthrough reference https://www.dofuspourlesnoobs.com/le-sens-du-sacrifice.html. Actor cells, dialogue edges and incorrect-ritual behavior inferred; pending native replay."},
+  {"objective": 15112, "quest": 2087, "kind": "order", "map": 197918722, "afterObjectives": [15111], "why": "Quest 2087 (Le sens du sacrifice): local 3.6.10.11 quest catalogue and native NPC/interactive IDs; walkthrough reference https://www.dofuspourlesnoobs.com/le-sens-du-sacrifice.html. Actor cells, dialogue edges and incorrect-ritual behavior inferred; pending native replay."},
+  {"objective": 15113, "quest": 2087, "kind": "order", "afterObjectives": [15112], "why": "Quest 2087 (Le sens du sacrifice): local 3.6.10.11 quest catalogue and native NPC/interactive IDs; walkthrough reference https://www.dofuspourlesnoobs.com/le-sens-du-sacrifice.html. Actor cells, dialogue edges and incorrect-ritual behavior inferred; pending native replay."},
+  {"objective": 15114, "quest": 2087, "kind": "order", "map": 198444040, "afterObjectives": [15113], "why": "Quest 2087 (Le sens du sacrifice): local 3.6.10.11 quest catalogue and native NPC/interactive IDs; walkthrough reference https://www.dofuspourlesnoobs.com/le-sens-du-sacrifice.html. Actor cells, dialogue edges and incorrect-ritual behavior inferred; pending native replay."},
+  {"objective": 15115, "quest": 2087, "kind": "click", "elements": [{"map": 198444040, "element": 517377}], "requires": [{"item": 21255, "count": 1}], "spends": true, "afterObjectives": [15114], "why": "Quest 2087 (Le sens du sacrifice): local 3.6.10.11 quest catalogue and native NPC/interactive IDs; walkthrough reference https://www.dofuspourlesnoobs.com/le-sens-du-sacrifice.html. Actor cells, dialogue edges and incorrect-ritual behavior inferred; pending native replay."},
+  {"objective": 15116, "quest": 2087, "kind": "click", "allElements": true, "givesEach": true, "elements": [{"map": 198445062, "element": 517411}, {"map": 198446082, "element": 517380}, {"map": 198447104, "element": 517412}, {"map": 198445314, "element": 517382}, {"map": 198443266, "element": 517410}], "gives": [{"item": 21258, "count": 5}], "afterObjectives": [15115], "why": "Quest 2087 (Le sens du sacrifice): local 3.6.10.11 quest catalogue and native NPC/interactive IDs; walkthrough reference https://www.dofuspourlesnoobs.com/le-sens-du-sacrifice.html. Actor cells, dialogue edges and incorrect-ritual behavior inferred; pending native replay."},
+  {"objective": 15117, "quest": 2087, "kind": "click", "elements": [{"map": 198444040, "element": 517378}], "requires": [{"item": 21258, "count": 5}], "spends": true, "afterObjectives": [15116], "why": "Quest 2087 (Le sens du sacrifice): local 3.6.10.11 quest catalogue and native NPC/interactive IDs; walkthrough reference https://www.dofuspourlesnoobs.com/le-sens-du-sacrifice.html. Actor cells, dialogue edges and incorrect-ritual behavior inferred; pending native replay."},
+  {"objective": 15118, "quest": 2087, "kind": "order", "map": 198444040, "afterObjectives": [15117], "why": "Quest 2087 (Le sens du sacrifice): local 3.6.10.11 quest catalogue and native NPC/interactive IDs; walkthrough reference https://www.dofuspourlesnoobs.com/le-sens-du-sacrifice.html. Actor cells, dialogue edges and incorrect-ritual behavior inferred; pending native replay."},
+  {"objective": 15119, "quest": 2087, "kind": "order", "map": 198444040, "afterObjectives": [15118], "why": "Quest 2087 (Le sens du sacrifice): local 3.6.10.11 quest catalogue and native NPC/interactive IDs; walkthrough reference https://www.dofuspourlesnoobs.com/le-sens-du-sacrifice.html. Actor cells, dialogue edges and incorrect-ritual behavior inferred; pending native replay."},
+  {"objective": 15120, "quest": 2087, "kind": "order", "map": 198709250, "afterObjectives": [15119], "why": "Quest 2087 (Le sens du sacrifice): local 3.6.10.11 quest catalogue and native NPC/interactive IDs; walkthrough reference https://www.dofuspourlesnoobs.com/le-sens-du-sacrifice.html. Actor cells, dialogue edges and incorrect-ritual behavior inferred; pending native replay."},
+  {"objective": 15121, "quest": 2087, "kind": "click", "elements": [{"map": 198709250, "element": 517370}], "afterObjectives": [15120], "why": "Quest 2087 (Le sens du sacrifice): local 3.6.10.11 quest catalogue and native NPC/interactive IDs; walkthrough reference https://www.dofuspourlesnoobs.com/le-sens-du-sacrifice.html. Actor cells, dialogue edges and incorrect-ritual behavior inferred; pending native replay."},
+  {"objective": 15122, "quest": 2087, "kind": "order", "map": 198709250, "afterObjectives": [15121], "why": "Quest 2087 (Le sens du sacrifice): local 3.6.10.11 quest catalogue and native NPC/interactive IDs; walkthrough reference https://www.dofuspourlesnoobs.com/le-sens-du-sacrifice.html. Actor cells, dialogue edges and incorrect-ritual behavior inferred; pending native replay."},
+  {"objective": 15123, "quest": 2087, "kind": "order", "map": 197918722, "afterObjectives": [15122], "why": "Quest 2087 (Le sens du sacrifice): local 3.6.10.11 quest catalogue and native NPC/interactive IDs; walkthrough reference https://www.dofuspourlesnoobs.com/le-sens-du-sacrifice.html. Actor cells, dialogue edges and incorrect-ritual behavior inferred; pending native replay."},
+  {"objective": 15124, "quest": 2087, "kind": "order", "map": 197918722, "afterObjectives": [15123], "why": "Quest 2087 (Le sens du sacrifice): local 3.6.10.11 quest catalogue and native NPC/interactive IDs; walkthrough reference https://www.dofuspourlesnoobs.com/le-sens-du-sacrifice.html. Actor cells, dialogue edges and incorrect-ritual behavior inferred; pending native replay."},
+  {"objective": 15125, "quest": 2087, "kind": "order", "map": 197918722, "afterObjectives": [15124], "why": "Quest 2087 (Le sens du sacrifice): local 3.6.10.11 quest catalogue and native NPC/interactive IDs; walkthrough reference https://www.dofuspourlesnoobs.com/le-sens-du-sacrifice.html. Actor cells, dialogue edges and incorrect-ritual behavior inferred; pending native replay."},
+  {"objective": 15126, "quest": 2087, "kind": "order", "afterObjectives": [15125], "why": "Quest 2087 (Le sens du sacrifice): local 3.6.10.11 quest catalogue and native NPC/interactive IDs; walkthrough reference https://www.dofuspourlesnoobs.com/le-sens-du-sacrifice.html. Actor cells, dialogue edges and incorrect-ritual behavior inferred; pending native replay."},
+  {"objective": 15128, "quest": 2087, "kind": "order", "map": 191105026, "afterObjectives": [15126], "why": "Quest 2087 (Le sens du sacrifice): local 3.6.10.11 quest catalogue and native NPC/interactive IDs; walkthrough reference https://www.dofuspourlesnoobs.com/le-sens-du-sacrifice.html. Actor cells, dialogue edges and incorrect-ritual behavior inferred; pending native replay."},
+  {"objective": 15129, "quest": 2088, "kind": "order", "anyOrder": true, "why": "Four independent hunts, count ordinary victories through the native catalogue (20 each)."},
+  {"objective": 15130, "quest": 2088, "kind": "order", "anyOrder": true, "why": "Four independent hunts, count ordinary victories through the native catalogue (20 each)."},
+  {"objective": 15131, "quest": 2088, "kind": "order", "anyOrder": true, "why": "Four independent hunts, count ordinary victories through the native catalogue (20 each)."},
+  {"objective": 15132, "quest": 2088, "kind": "order", "anyOrder": true, "why": "Four independent hunts, count ordinary victories through the native catalogue (20 each)."},
+  {"objective": 15133, "quest": 2088, "kind": "order", "map": 197919748, "afterObjectives": [15129, 15130, 15131, 15132], "mapCleared": true, "why": "The goblins leave only once all 80 creatures have been beaten and no roleplay group remains on this map."},
+  {
+   "objective": 13860,
+   "quest": 1998,
+   "kind": "order",
+   "afterObjectives": [13859],
+   "why": "Journal order, Dofus pour les noobs («Qui sème le vent récolte l'Artempeth»): Erty after the plants are watered; held back until the one before it is done."
+  },
+  {
+   "objective": 13861,
+   "quest": 1998,
+   "kind": "order",
+   "afterObjectives": [13860],
+   "why": "Journal order, Dofus pour les noobs («Qui sème le vent récolte l'Artempeth»): Mawy Ingals after Erty sends the player; held back until the one before it is done."
+  },
+  {
+   "objective": 13862,
+   "quest": 1998,
+   "kind": "order",
+   "afterObjectives": [13861],
+   "why": "Journal order, Dofus pour les noobs («Qui sème le vent récolte l'Artempeth»): Emia Elliesol after Mawy; held back until the one before it is done."
+  },
+  {
+   "objective": 13863,
+   "quest": 1998,
+   "kind": "order",
+   "afterObjectives": [13862],
+   "why": "Journal order, Dofus pour les noobs («Qui sème le vent récolte l'Artempeth»): Nibe Lulle after Emia; held back until the one before it is done."
+  },
+  {
+   "objective": 13864,
+   "quest": 1998,
+   "kind": "order",
+   "afterObjectives": [13863],
+   "why": "Journal order, Dofus pour les noobs («Qui sème le vent récolte l'Artempeth»): the four ingredients are shown to Nibe once he asked; held back until the one before it is done."
+  },
+  {
+   "objective": 13865,
+   "quest": 1998,
+   "kind": "order",
+   "afterObjectives": [13863],
+   "why": "Journal order, Dofus pour les noobs («Qui sème le vent récolte l'Artempeth»): idem; held back until the one before it is done."
+  },
+  {
+   "objective": 13866,
+   "quest": 1998,
+   "kind": "order",
+   "afterObjectives": [13863],
+   "why": "Journal order, Dofus pour les noobs («Qui sème le vent récolte l'Artempeth»): idem; held back until the one before it is done."
+  },
+  {
+   "objective": 13867,
+   "quest": 1998,
+   "kind": "order",
+   "afterObjectives": [13863],
+   "why": "Journal order, Dofus pour les noobs («Qui sème le vent récolte l'Artempeth»): idem; held back until the one before it is done."
+  },
+  {
+   "objective": 13868,
+   "quest": 1998,
+   "kind": "order",
+   "afterObjectives": [13867],
+   "why": "Journal order, Dofus pour les noobs («Qui sème le vent récolte l'Artempeth»): the vermicide is made at the still after the ingredients; held back until the one before it is done."
+  },
+  {
+   "objective": 13869,
+   "quest": 1998,
+   "kind": "order",
+   "afterObjectives": [13868],
+   "why": "Journal order, Dofus pour les noobs («Qui sème le vent récolte l'Artempeth»): Emia asks for the granary tests after the vermicide; held back until the one before it is done."
+  },
+  {
+   "objective": 13873,
+   "quest": 1998,
+   "kind": "order",
+   "afterObjectives": [13872],
+   "why": "Journal order, Dofus pour les noobs («Qui sème le vent récolte l'Artempeth»): the report to Nibe after both granaries; held back until the one before it is done."
+  },
+  {
+   "objective": 13874,
+   "quest": 1998,
+   "kind": "order",
+   "afterObjectives": [13873],
+   "why": "Journal order, Dofus pour les noobs («Qui sème le vent récolte l'Artempeth»): back to Erty after Nibe; held back until the one before it is done."
+  },
+  {
+   "objective": 13875,
+   "quest": 1998,
+   "kind": "order",
+   "afterObjectives": [13874],
+   "why": "Journal order, Dofus pour les noobs («Qui sème le vent récolte l'Artempeth»): the notebook cellar after Erty asks; held back until the one before it is done."
+  },
+  {
+   "objective": 13876,
+   "quest": 1998,
+   "kind": "order",
+   "afterObjectives": [13875],
+   "why": "Journal order, Dofus pour les noobs («Qui sème le vent récolte l'Artempeth»): the Artempeth rose after the cellar is entered; held back until the one before it is done."
+  },
+  {
+   "objective": 13877,
+   "quest": 1998,
+   "kind": "order",
+   "afterObjectives": [13876],
+   "why": "Journal order, Dofus pour les noobs («Qui sème le vent récolte l'Artempeth»): the flower to Erty after the fight; held back until the one before it is done."
+  },
+  {
+   "objective": 13878,
+   "quest": 1998,
+   "kind": "order",
+   "afterObjectives": [13877],
+   "why": "Journal order, Dofus pour les noobs («Qui sème le vent récolte l'Artempeth»): Ramon Santo after Erty; held back until the one before it is done."
+  },
+  {
+   "objective": 13879,
+   "quest": 1998,
+   "kind": "order",
+   "afterObjectives": [13878],
+   "why": "Journal order, Dofus pour les noobs («Qui sème le vent récolte l'Artempeth»): Erty last, after Ramon; held back until the one before it is done."
   }
   ]
 }

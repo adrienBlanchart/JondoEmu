@@ -2425,6 +2425,16 @@ namespace Jondo.Unity.Server.Handlers
                     if (suyo == spell) return LimitesDeGrado(spell, grado);
                 }
             }
+            // The grade announced in the fight bar is authoritative for equipment-lent spells.
+            // Some spells have higher grades reserved for their own triggered sub-casts.
+            // Never use another character's equipment while resolving a summoned/AI caster.
+            if (!caster.IsMonster && Network.SessionContext.Actual?.CharacterId == caster.Id)
+            {
+                foreach (var (lent, grade) in Managers.ItemLentSpells.OfWornItems())
+                {
+                    if (lent == spell) return LimitesDeGrado(spell, grade);
+                }
+            }
             return LimitesDe(spell, caster.Level);
         }
 
@@ -5062,7 +5072,11 @@ namespace Jondo.Unity.Server.Handlers
                     // the line points. Rainikron's direction glyphs (8918-8921) aim at the board's
                     // corners and lie next to the Minikron; judged from the corner, their state
                     // reached nobody on the glyph.
-                    desde = glifo.Centro >= 0 && glifo.ZoneShape != 'l' ? glifo.Centro : -1;
+                    // Lunorbe's ray covers a line across the board, but its child 14065
+                    // consists of point effects. They belong to the fighter on the ray,
+                    // not the orb at its origin; otherwise no player receives state 1279.
+                    bool lunorbeRay = glifo.Hechizo == 14065 && glifo.Grado == 1;
+                    desde = glifo.Centro >= 0 && glifo.ZoneShape != 'l' && !lunorbeRay ? glifo.Centro : -1;
                 }
                 // Set off by its owner (Trashumancia, Posicion Defensiva), a glyph that hurts goes off
                 // over its ground: "danos inmediatos a todos los enemigos en su interior". Cast on the
@@ -6771,6 +6785,8 @@ namespace Jondo.Unity.Server.Handlers
                                                       bool critico = false, int rondaDelEnganche = -1,
                                                       bool soloAlObjetivo = false, bool conducta = false)
         {
+            filas = Managers.EffectEngine.SelectLunarPhaseRows(caster, hechizo, grado, filas);
+
             // A delayed blow is no blow at the cast: the engine registers it to wait.
             bool EsGolpe(Managers.SpellEffect f)
                 => Managers.EffectEngine.EsDeDano(f.EffectId)
@@ -11576,13 +11592,24 @@ namespace Jondo.Unity.Server.Handlers
                 // it armed never goes off (the Tofu Noroshi's «Chispa», a kill of every enemy
                 // around it two turns on, is stopped by putting the fire out first).
                 bool armadoPorInvocado = muerto.EsInvocado;
+                // Reflets Placides (Levitrof 3655, spell 4521): the delayed execution
+                // must vanish when its source dies. Other delayed spells keep their
+                // existing lifetime; this is not a blanket removal of delayed damage.
+                bool levitrof = muerto.IsMonster && muerto.MonsterId == 3655;
                 bool leSobrevive(Jondo.Unity.World.Fights.Buff fila)
-                    => (porSuMuerte is int antes && fila.Numero > antes)
-                       || (!(fila.Pendiente && armadoPorInvocado) && Jondo.Unity.World.Fights.Buffs.OutlivesItsCaster(fila));
+                {
+                    if (levitrof && fila.Pendiente && fila.HechizoOrigen == 4521
+                        && fila.EffectId == Managers.EffectEngine.MataAlObjetivo)
+                        return false;
+                    if (porSuMuerte is int antes && fila.Numero > antes) return true;
+                    if (fila.Pendiente && !armadoPorInvocado) return true;
+                    return !(fila.Pendiente && armadoPorInvocado)
+                           && Jondo.Unity.World.Fights.Buffs.OutlivesItsCaster(fila);
+                }
                 foreach (var otro in TodosLosCombatientes(fight).ToList())
                 {
                     if (otro == null || otro == muerto || !otro.IsAlive) continue;
-                    var quitados = otro.Buffs.QuitarLoDe(muerto.Id, leSobrevive, waitingToo: armadoPorInvocado);
+                    var quitados = otro.Buffs.QuitarLoDe(muerto.Id, leSobrevive, waitingToo: armadoPorInvocado || levitrof);
                     var refrescos = new List<(int Characteristic, long Base, long Gear, long Buff)>();
                     foreach (var quitado in quitados)
                     {
@@ -11687,13 +11714,15 @@ namespace Jondo.Unity.Server.Handlers
                 invocado.CurrentHP = 0;
                 if (!fight.Muertos.Contains(invocado)) fight.Muertos.Add(invocado);
                 await ATodosAsync(fight, CombatActions.Death(muerto.Id, invocado.Id));
-                if (invocado.MonsterId == Managers.ForgelanceCombat.Lance && Managers.ForgelanceCombat.Is(muerto))
-                    await RemoveLanceMarksAsync(stream, fight, invocado);
             }
 
             Program.LogDebug($"[Fight] With {muerto.Id} its {suyos.Count} summon(s) fall: " +
                              $"{string.Join(", ", suyos.ConvertAll(f => f.Id.ToString()))}.");
-            foreach (var invocado in suyos) await SusInvocadosCaenAsync(stream, fight, invocado);
+            // A summon that falls with its owner also loses the rows and marks it put on the
+            // living. In Torkelonia's room, the Lunorbe's 14048 grants 1277 to all monsters;
+            // dropping its HP alone leaves the survivors invulnerable with no ray to lift it.
+            // Use the ordinary death cleanup, including the recursive cleanup of its own summons.
+            foreach (var invocado in suyos) await CaenSusInvocadosAsync(stream, fight, invocado);
             return true;
         }
 
@@ -13225,6 +13254,8 @@ namespace Jondo.Unity.Server.Handlers
                 loot = won ? RollFightLoot(fight, extraDeRetos, out caidos) : new Dictionary<int, int>();
             }
 
+            NpcHarvests.FightEnded(session, fight.FightId, won, caidos.Select(item => item.ItemId));
+
             // And the quests that asked for defeating something: this is where it is known that it
             // really fell, and the client is not trusted on that. After the loot, not before: the
             // client's drop rows of a quest's monster want its objective still to do -- Vantarde's
@@ -14182,6 +14213,7 @@ namespace Jondo.Unity.Server.Handlers
                 if (more > 0) loot[item] = Managers.Almanax.Raised(loot[item], more, Random.Shared);
             }
 
+            NpcHarvests.RollReward(GameState.CharacterId, fight.FightId, loot, own);
             return loot;
         }
 

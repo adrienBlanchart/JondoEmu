@@ -244,6 +244,7 @@ namespace Jondo.Unity.Server.Handlers
             // And close his window, which does not close by itself. In the capture the kld goes out
             // here, between the kamas and the new map's jss.
             await CloseAsync(session);
+            await CrocuzkoSacrifice.OnSuccessfulZaapTravelAsync(session, kind, from, target);
             Console.WriteLine($"[Zaap] Travel to {target} ({what}), cell " +
                                $"{Jondo.Unity.Server.Network.SessionContext.State.CellId}, {cost} kamas. Waiting for the jrh.");
         }
@@ -312,7 +313,7 @@ namespace Jondo.Unity.Server.Handlers
         /// arriving on a map and while its autopilot plans a route, as the "feria del troll" and
         /// "autopilotaje" captures show (165153537 at 50, then without a price once there).
         /// </summary>
-#if !JONDO_PROTOCOL_3_8_1_2
+#if !JONDO_MODERN_PROTOCOL
         public static Task TellCostAsync(GameSession session, long map) => map <= 0 ? Task.CompletedTask :
             session.SendAsync(new Game.ZaapPriceEvent(map, checked((int)CostBetween(session.MapId, map))));
 #endif

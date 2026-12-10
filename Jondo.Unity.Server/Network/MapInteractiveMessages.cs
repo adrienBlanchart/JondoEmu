@@ -38,6 +38,8 @@ internal static class MapInteractiveMessages
         // offer on it.
         foreach (var (binding, elementId) in questElements)
         {
+            // Named repellent props must not fall back to an unnamed action when hidden.
+            if (binding.QuestId == CrocuzkoRepellent.Quest && InteractiveRegistry.HasActionsAt(mapId, elementId)) continue;
             if (elements.Any(e => e.ElementId == elementId && e.EnabledSkills.Count > 0)) continue;
             Add(elementId, binding.SkillId, binding.TypeId);
         }
@@ -85,7 +87,14 @@ internal static class MapInteractiveMessages
             Add(elementId, QuestBinding.DefaultSkill, scripted.ElementType != 0 ? scripted.ElementType : QuestBinding.DefaultType);
         }
         int altar = AlmanaxOfferingHandler.AltarOn(mapId);
-        if (altar != 0 && AlmanaxOfferingHandler.MayPray()) Add(altar, QuestBinding.DefaultSkill, QuestBinding.DefaultType);
+        if (ProtectorBlessingHandler.CanPray(mapId))
+        {
+            altar = AlmanaxTemple.AltarOf(mapId);
+            elements.RemoveAll(e => e.ElementId == altar);
+            states.RemoveAll(s => s.ElementId == altar);
+            Add(altar, QuestBinding.DefaultSkill, QuestBinding.DefaultType);
+        }
+        else if (altar != 0 && AlmanaxOfferingHandler.MayPray()) Add(altar, QuestBinding.DefaultSkill, QuestBinding.DefaultType);
         return (elements.ToArray(), states.ToArray());
     }
 
@@ -138,7 +147,8 @@ internal static class MapInteractiveMessages
             };
         }
 
-        var visible = TravelersTowerHandler.VisibleActions(interactive, viewer)
+        var visible = CrocuzkoRepellent.VisibleActions(interactive)
+            ?? TravelersTowerHandler.VisibleActions(interactive, viewer)
             ?? TimeExplosivesHandler.VisibleActions(interactive, viewer)
             ?? TreasureHuntHandler.VisibleActions(interactive)
             ?? InteractiveWaysHandler.VisibleActions(interactive)

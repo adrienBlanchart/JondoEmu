@@ -119,7 +119,7 @@ public enum CharacterCreationResult
 {
     CreateOk, CreateErrorNoReason, CreateErrorInvalidName, CreateErrorTooManyCharacters, CreateErrorNotAllowed,
     CreateErrorNewPlayerNotAllowed, Fallback6, Fallback7, Fallback8,
-#if JONDO_PROTOCOL_3_8_1_2
+#if JONDO_MODERN_PROTOCOL
     Fallback9,
 #endif
 }
@@ -290,7 +290,7 @@ public sealed record ExchangeObjectRemovedEvent(int ObjectUid, bool Remote) : Ga
 
 public sealed record ExchangeObjectRemovedFromBagEvent(int ObjectUid, bool Remote) : GameEvent;
 
-#if JONDO_PROTOCOL_3_8_1_2
+#if JONDO_MODERN_PROTOCOL
 public sealed record ExchangeObjectsAddedEvent(IReadOnlyList<ObjectItemInventory> Objects, bool Remote, float FmPower) : GameEvent;
 #else
 public sealed record ExchangeObjectsAddedEvent(IReadOnlyList<ObjectItemInventory> Objects, bool Remote, float? FmPower) : GameEvent;
@@ -491,7 +491,7 @@ public sealed record FightEffectAddedEvent(FightRemovableEffectExtendedInformati
 public enum FightEffectKind
 {
     Unknown0, Unknown1, State, WorldBossPhase, Unknown4, NoFlags, FightLog, Triggered,
-#if JONDO_PROTOCOL_3_8_1_2
+#if JONDO_MODERN_PROTOCOL
     Unknown8, Unknown9, Unknown10,
 #endif
 }
@@ -557,7 +557,7 @@ public enum FightInvisibilityState { Invisible, Detected, Visible }
 public sealed record FightIsTurnReadyEvent() : GameEvent;
 
 public sealed record FightJoinEvent(bool IsTeamPhase, bool IsFightStarted,
-#if JONDO_PROTOCOL_3_8_1_2
+#if JONDO_MODERN_PROTOCOL
     int TimeMaxBeforeFightStart,
 #else
     long TimeMaxBeforeFightStart,
@@ -626,14 +626,14 @@ public sealed record FightReadyRequest(bool IsReady) : GameRequest;
 public sealed record FightRefreshCharacterStatsEvent(long FighterId, FightCharacteristics Stats) : GameEvent;
 
 public sealed record FightRemovableEffect(int Param1, long TargetId, int BuffId, int SpellGrade, FightTurn EndTurn,
-#if JONDO_PROTOCOL_3_8_1_2
+#if JONDO_MODERN_PROTOCOL
     FightEffectTrigger? Trigger,
 #else
     string Trigger,
 #endif
     int SpellEffectUid, bool Critical, int Param3, FightTurn StartTurn, int Param2, int SpellId, FightEffectKind Kind, EffectDissipationState DissipationState);
 
-#if JONDO_PROTOCOL_3_8_1_2
+#if JONDO_MODERN_PROTOCOL
 public sealed record FightEffectTrigger(FightEffectTriggerDetails? Details, IReadOnlyList<int> Parameters, string Name);
 public sealed record FightEffectTriggerDetails(int FormatArg1, string FormatArg2, int FormatArg3);
 #endif
@@ -895,6 +895,19 @@ public enum InventorySourceContext { Unknown0, BidHouse, Craft }
 
 public sealed record InventorySourceSelectionRequest(IReadOnlyList<ObjectStorage> AdditionalSources, InventorySourceContext Context) : GameRequest;
 
+public sealed record ExitRequest() : GameRequest;
+public sealed record ExperienceLimitRequest(int ExperienceLimitPercentage) : GameRequest;
+public sealed record ActivitySuggestionsRequest(int MinLevel, int MaxLevel, int AreaId, int ActivityCategoryId, int CardsNumber) : GameRequest;
+public sealed record ActivitySuggestionsEvent(IReadOnlyList<int> LockedActivities, IReadOnlyList<int> UnlockedActivities) : GameEvent;
+public sealed record ActivityLockRequest(int ActivityId) : GameRequest;
+public sealed record QuestObjectiveUnfollowRequest(int QuestId, int ObjectiveId) : GameRequest;
+public sealed record QuestObjectiveFollowRequest(int QuestId, int ObjectiveId) : GameRequest;
+public sealed record QuestObjectiveValidationRequest(int QuestId, int ObjectiveId) : GameRequest;
+public sealed record QuestsFollowedOrderRefreshRequest(IReadOnlyList<int> Quests) : GameRequest;
+public sealed record GameActionItemConsumeRequest(int ActionId, long PlayerId) : GameRequest;
+public sealed record GameActionItemConsumeAllRequest(long PlayerId) : GameRequest;
+public sealed record GameActionItemConsumedEvent(int ActionId) : GameEvent;
+
 public sealed record InventoryWeightEvent(int InventoryWeight, int WeightMax) : GameEvent;
 
 public sealed record ItemMinimalInformation(int ObjectGid, IReadOnlyList<ObjectEffect> Effects, ItemMinimalInformationComplementCase ComplementCase);
@@ -1078,7 +1091,7 @@ public sealed record ObjectEffectRideParentsValue(int FirstParent, int SecondPar
 public enum ObjectError
 {
     InventoryFull, CannotEquipTwice, NotTradable, CannotDrop,
-#if !JONDO_PROTOCOL_3_8_1_2
+#if !JONDO_MODERN_PROTOCOL
     CannotDropNoPlace,
 #endif
     CannotDestroy = 5, LevelTooLow, CannotUnequip, CannotEquipHere, Criterions, SymbioticObjectError, EvolutiveObjectRefusedFood
@@ -1262,7 +1275,7 @@ public enum SpellModifierType { InvalidModification, Range, Damage, BaseDamage, 
 public enum SpellType
 {
     Unknown0, Unknown1, Unknown2, Unknown3, Unknown4, Unknown5, Unknown6, Unknown7, Unknown8, Unknown9,
-#if JONDO_PROTOCOL_3_8_1_2
+#if JONDO_MODERN_PROTOCOL
     Unknown10,
 #endif
 }
@@ -1280,7 +1293,7 @@ public enum SubEntityBindingPointCategory
 }
 
 public sealed record SubEntityInformation(EntityLook SubEntityLook, int BindingPointIndex,
-#if JONDO_PROTOCOL_3_8_1_2
+#if JONDO_MODERN_PROTOCOL
     SubEntityBindingPointCategory? BindingPointCategory, int BindingPointCategoryValue = 0);
 #else
     SubEntityBindingPointCategory BindingPointCategory);
@@ -1345,6 +1358,8 @@ public sealed record AchievementRewardResultEvent(bool Success, int AchievementI
 
 public sealed record AchievementsAlmostFinishedDetailedEvent(IReadOnlyList<Achievement> AlmostFinishedAchievements) : GameEvent;
 
+public sealed record AchievementsAlmostFinishedDetailedRequest() : GameRequest;
+
 public sealed record AchievementsDetailedEvent(IReadOnlyList<Achievement> Achievements) : GameEvent;
 
 public sealed record AchievementsDetailedRequest(int CategoryId) : GameRequest;
@@ -1352,6 +1367,8 @@ public sealed record AchievementsDetailedRequest(int CategoryId) : GameRequest;
 public sealed record AchievementsEvent(IReadOnlyList<AchievedAchievement> AchievedAchievements) : GameEvent;
 
 public sealed record AchievementsPioneerRanksResponse(IReadOnlyList<AchievementPioneerRank> AchievementsPioneerRanks) : GameResponse;
+
+public sealed record AchievementsPioneerRanksRequest() : GameRequest;
 
 public sealed record AlignmentRankUpdateEvent(int AlignmentRank) : GameEvent;
 
@@ -1571,7 +1588,7 @@ public sealed record OutfitDraftRequest(OutfitDraftTarget Target) : GameRequest;
 public sealed record OutfitDraftResponse(Outfit? Outfit) : GameEvent;
 public sealed record OutfitCreateEmptyRequest(int HeadId, int PictogramId, string Name, ColorPalette? Colors) : GameRequest;
 public sealed record OutfitDuplicateRequest(string OutfitUuid, string Name, int PictogramId) : GameRequest;
-#if JONDO_PROTOCOL_3_8_1_2
+#if JONDO_MODERN_PROTOCOL
 public sealed record OutfitCreationResponse(bool Success, Outfit? OutfitCreated) : GameResponse;
 #else
 public sealed record OutfitCreationResponse(bool Success, Outfit? OutfitCreated, string OutfitUuid) : GameResponse;
