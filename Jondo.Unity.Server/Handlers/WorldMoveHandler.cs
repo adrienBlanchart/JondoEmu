@@ -72,7 +72,13 @@ namespace Jondo.Unity.Server.Handlers
             if (session.State.IsInFight) return;
             using var context = SessionContext.Push(session);
             var map = session.Map;
-            var cells = Remember(session, request);
+            var cells = Remember(session, request, out bool blocked);
+            if (blocked)
+            {
+                var (x, y) = MapGeometry.CellToPoint(session.State.CellId);
+                await session.SendAsync(new MapMovementRefusedEvent(x, y));
+                return;
+            }
             if (cells.Count == 0) return;
 
             await map.SendAsync(new GameMapMovementEvent(cells, session.CharacterId, request.Cautious));
@@ -96,8 +102,9 @@ namespace Jondo.Unity.Server.Handlers
         /// until this was recorded the character was still officially standing wherever it logged
         /// in.
         /// </summary>
-        private static List<int> Remember(GameSession session, MapMovementRequest request)
+        private static List<int> Remember(GameSession session, MapMovementRequest request, out bool blocked)
         {
+            blocked = false;
             var state = session.State;
             var steps = request.KeyCells;
             if (steps.Count == 0) return new();
@@ -114,6 +121,12 @@ namespace Jondo.Unity.Server.Handlers
             var cells = ExpandRoleplayPath(steps);
             if (cells.Count == 0) return cells;
 
+            if (CrossesClosedGate(cells, state.CellId, cell => Managers.InteractiveTriggers.IsBlocked(state.MapId, cell)))
+            {
+                blocked = true;
+                return new();
+            }
+
             long last = steps[steps.Count - 1];
             int cell = (int)(last & 0xFFF);
             int facing = (int)(last >> 12);
@@ -126,6 +139,9 @@ namespace Jondo.Unity.Server.Handlers
 
             return cells;
         }
+
+        internal static bool CrossesClosedGate(IReadOnlyList<int> cells, int current, Func<int, bool> blocked)
+            => cells.Skip(cells.Count > 0 && cells[0] == current ? 1 : 0).Any(blocked);
 
         // Clockwise from visual east, in MapGeometry's (x, y) coordinates. Roleplay
         // permits all eight directions, unlike the four-neighbour combat pathfinder.
@@ -170,7 +186,9 @@ namespace Jondo.Unity.Server.Handlers
             using var context = SessionContext.Push(session);
             int cell = request.CellId;
             var state = session.State;
-            if (cell < 0 || !MapManager.WalkableCells.TryGetValue(state.MapId, out var walkable) || !walkable.Contains(cell))
+            if (cell < 0 || Managers.InteractiveTriggers.IsBlocked(state.MapId, cell) ||
+                (!Managers.InteractiveTriggers.IsOpenedObstacle(state.MapId, cell) &&
+                 (!MapManager.WalkableCells.TryGetValue(state.MapId, out var walkable) || !walkable.Contains(cell))))
                 return;
             state.CellId = cell;
             state.PendingMovementMapId = 0;
@@ -203,6 +221,7 @@ namespace Jondo.Unity.Server.Handlers
             // goes on exactly to the usual jqk.
             if (!TryTakeCompletedMovement(session.State, out long mapId, out int cellId) || stream == null)
                 return;
+            if (Managers.InteractiveTriggers.IsBlocked(mapId, cellId)) return;
             // A quest that only asked to take a few steps here (the tutorial's first objective).
             await Managers.Quests.OnWalkedAsync(session, mapId, cellId);
             // A plate of a gate that wants characters on all its plates at once.
@@ -223,6 +242,8 @@ namespace Jondo.Unity.Server.Handlers
                 return;
             // Nor through an abyssal base door that is shut.
             if (!Managers.AbyssalBase.MayPass(mapId, route.ElementId))
+                return;
+            if (Managers.InteractiveTriggers.IsBlocked(mapId, route.SourceCellId))
                 return;
 
             var (toMap, toCell) = TeleportHandler.ResolveDestination(route, Managers.ItemCriteria.Holds);
@@ -269,6 +290,7 @@ namespace Jondo.Unity.Server.Handlers
                 Console.WriteLine($"[Move] The client asked again for map {asked}, where it already is; it stays.");
                 return;
             }
+            if (Managers.InteractiveTriggers.IsBlocked(session.State.MapId, session.State.CellId)) return;
             if (session.Stream == null) throw new InvalidOperationException("Map travel requires a connected game session.");
             if (Managers.Jail.HoldNotice(session) is { } jailNotice)
             {

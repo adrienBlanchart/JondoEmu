@@ -73,6 +73,15 @@ namespace Jondo.Unity.Server.Handlers
                 return;
             }
 
+            if (Managers.InteractiveTriggers.IsBlocked(sourceMapId, route.SourceCellId))
+            {
+                if (route.GfxId == 3507)
+                    await session.SendAsync(new Game.InteractiveUseErrorEvent(elementId));
+                else
+                    await RefuseAsync(session, elementId, skillId, route.SourceCellId, route.InteractiveType);
+                return;
+            }
+
             // Several passages on one element, each with its criterion: the first that holds leads.
             while (route.Criterion.Length > 0 && !Managers.ItemCriteria.Holds(route.Criterion) && route.Otherwise != null)
                 route = route.Otherwise;
